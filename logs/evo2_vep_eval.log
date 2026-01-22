@@ -1,0 +1,664 @@
+2026-01-19 16:09:53,754 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 16:09:56,714 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 16:09:56,727 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 16:09:56,898 INFO: Initializing 32 blocks...
+2026-01-19 16:09:56,898 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 16:09:56,916 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 16:09:56,916 INFO: Parameter count for block 0: 202426112
+2026-01-19 16:09:56,918 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 16:09:56,918 INFO: Parameter count for block 1: 202461184
+2026-01-19 16:09:56,920 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 16:09:56,920 INFO: Parameter count for block 2: 202559488
+2026-01-19 16:09:56,966 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 16:09:56,966 INFO: Parameter count for block 3: 202387456
+2026-01-19 16:09:56,968 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 16:09:56,968 INFO: Parameter count for block 4: 202426112
+2026-01-19 16:09:56,970 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 16:09:56,970 INFO: Parameter count for block 5: 202461184
+2026-01-19 16:09:56,972 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 16:09:56,972 INFO: Parameter count for block 6: 202559488
+2026-01-19 16:09:56,974 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 16:09:56,974 INFO: Parameter count for block 7: 202426112
+2026-01-19 16:09:56,976 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 16:09:56,976 INFO: Parameter count for block 8: 202461184
+2026-01-19 16:09:56,978 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 16:09:56,978 INFO: Parameter count for block 9: 202559488
+2026-01-19 16:09:56,980 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 16:09:56,980 INFO: Parameter count for block 10: 202387456
+2026-01-19 16:09:56,982 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 16:09:56,982 INFO: Parameter count for block 11: 202426112
+2026-01-19 16:09:56,984 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 16:09:56,985 INFO: Parameter count for block 12: 202461184
+2026-01-19 16:09:56,987 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 16:09:56,987 INFO: Parameter count for block 13: 202559488
+2026-01-19 16:09:56,989 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 16:09:56,989 INFO: Parameter count for block 14: 202426112
+2026-01-19 16:09:56,991 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 16:09:56,991 INFO: Parameter count for block 15: 202461184
+2026-01-19 16:09:56,993 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 16:09:56,993 INFO: Parameter count for block 16: 202559488
+2026-01-19 16:09:56,995 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 16:09:56,995 INFO: Parameter count for block 17: 202387456
+2026-01-19 16:09:56,997 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 16:09:56,997 INFO: Parameter count for block 18: 202426112
+2026-01-19 16:09:56,999 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 16:09:56,999 INFO: Parameter count for block 19: 202461184
+2026-01-19 16:09:57,001 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 16:09:57,001 INFO: Parameter count for block 20: 202559488
+2026-01-19 16:09:57,003 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 16:09:57,003 INFO: Parameter count for block 21: 202426112
+2026-01-19 16:09:57,005 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 16:09:57,005 INFO: Parameter count for block 22: 202461184
+2026-01-19 16:09:57,007 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 16:09:57,007 INFO: Parameter count for block 23: 202559488
+2026-01-19 16:09:57,009 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 16:09:57,009 INFO: Parameter count for block 24: 202387456
+2026-01-19 16:09:57,011 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 16:09:57,011 INFO: Parameter count for block 25: 202426112
+2026-01-19 16:09:57,013 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 16:09:57,013 INFO: Parameter count for block 26: 202461184
+2026-01-19 16:09:57,015 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 16:09:57,015 INFO: Parameter count for block 27: 202559488
+2026-01-19 16:09:57,017 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 16:09:57,017 INFO: Parameter count for block 28: 202426112
+2026-01-19 16:09:57,019 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 16:09:57,019 INFO: Parameter count for block 29: 202461184
+2026-01-19 16:09:57,021 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 16:09:57,021 INFO: Parameter count for block 30: 202559488
+2026-01-19 16:09:57,023 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 16:09:57,023 INFO: Parameter count for block 31: 202387456
+2026-01-19 16:09:57,023 INFO: Initialized model
+2026-01-19 16:09:57,023 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 16:09:59,245 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 16:09:59,993 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 16:10:00,401 INFO: ✅ Evo2 native core verified (forward pass OK)
+2026-01-19 16:10:00,401 INFO: ✅ FlashAttention + TransformerEngine active
+2026-01-19 16:10:00,401 INFO: Model class: <class 'evo2.models.Evo2'>
+2026-01-19 16:10:00,401 INFO: Core class: <class 'vortex.model.model.StripedHyena'>
+2026-01-19 16:10:00,401 INFO: Execution path: Evo2 native (StripedHyena)
+2026-01-19 16:10:00,761 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 16:10:00,769 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 16:10:00,990 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:10:01,643 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:10:01,857 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 16:10:02,081 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 16:10:02,082 WARNING: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-01-19 16:10:02,342 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 16:10:02,584 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 16:10:02,796 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 16:10:02,928 INFO: ✓ Debug var_0: ref=-19.3750, var=-27.3750, delta=-8.0000
+2026-01-19 16:10:02,980 INFO: ✓ Debug var_1: ref=-27.1250, var=-27.1250, delta=0.0000
+2026-01-19 16:10:03,028 INFO: ✓ Debug var_2: ref=-27.3750, var=-27.1250, delta=0.2500
+2026-01-19 16:18:12,214 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 16:18:15,034 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 16:18:15,043 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 16:18:15,208 INFO: Initializing 32 blocks...
+2026-01-19 16:18:15,209 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 16:18:15,226 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 16:18:15,227 INFO: Parameter count for block 0: 202426112
+2026-01-19 16:18:15,229 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 16:18:15,229 INFO: Parameter count for block 1: 202461184
+2026-01-19 16:18:15,231 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 16:18:15,231 INFO: Parameter count for block 2: 202559488
+2026-01-19 16:18:15,275 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 16:18:15,275 INFO: Parameter count for block 3: 202387456
+2026-01-19 16:18:15,277 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 16:18:15,277 INFO: Parameter count for block 4: 202426112
+2026-01-19 16:18:15,279 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 16:18:15,279 INFO: Parameter count for block 5: 202461184
+2026-01-19 16:18:15,281 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 16:18:15,281 INFO: Parameter count for block 6: 202559488
+2026-01-19 16:18:15,283 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 16:18:15,283 INFO: Parameter count for block 7: 202426112
+2026-01-19 16:18:15,285 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 16:18:15,285 INFO: Parameter count for block 8: 202461184
+2026-01-19 16:18:15,287 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 16:18:15,287 INFO: Parameter count for block 9: 202559488
+2026-01-19 16:18:15,289 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 16:18:15,289 INFO: Parameter count for block 10: 202387456
+2026-01-19 16:18:15,291 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 16:18:15,291 INFO: Parameter count for block 11: 202426112
+2026-01-19 16:18:15,293 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 16:18:15,293 INFO: Parameter count for block 12: 202461184
+2026-01-19 16:18:15,295 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 16:18:15,295 INFO: Parameter count for block 13: 202559488
+2026-01-19 16:18:15,296 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 16:18:15,297 INFO: Parameter count for block 14: 202426112
+2026-01-19 16:18:15,298 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 16:18:15,299 INFO: Parameter count for block 15: 202461184
+2026-01-19 16:18:15,300 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 16:18:15,300 INFO: Parameter count for block 16: 202559488
+2026-01-19 16:18:15,302 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 16:18:15,302 INFO: Parameter count for block 17: 202387456
+2026-01-19 16:18:15,304 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 16:18:15,304 INFO: Parameter count for block 18: 202426112
+2026-01-19 16:18:15,306 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 16:18:15,306 INFO: Parameter count for block 19: 202461184
+2026-01-19 16:18:15,308 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 16:18:15,308 INFO: Parameter count for block 20: 202559488
+2026-01-19 16:18:15,310 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 16:18:15,310 INFO: Parameter count for block 21: 202426112
+2026-01-19 16:18:15,312 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 16:18:15,312 INFO: Parameter count for block 22: 202461184
+2026-01-19 16:18:15,314 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 16:18:15,314 INFO: Parameter count for block 23: 202559488
+2026-01-19 16:18:15,316 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 16:18:15,316 INFO: Parameter count for block 24: 202387456
+2026-01-19 16:18:15,318 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 16:18:15,318 INFO: Parameter count for block 25: 202426112
+2026-01-19 16:18:15,320 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 16:18:15,320 INFO: Parameter count for block 26: 202461184
+2026-01-19 16:18:15,321 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 16:18:15,322 INFO: Parameter count for block 27: 202559488
+2026-01-19 16:18:15,323 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 16:18:15,323 INFO: Parameter count for block 28: 202426112
+2026-01-19 16:18:15,325 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 16:18:15,325 INFO: Parameter count for block 29: 202461184
+2026-01-19 16:18:15,327 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 16:18:15,327 INFO: Parameter count for block 30: 202559488
+2026-01-19 16:18:15,329 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 16:18:15,329 INFO: Parameter count for block 31: 202387456
+2026-01-19 16:18:15,330 INFO: Initialized model
+2026-01-19 16:18:15,330 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 16:18:17,559 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 16:18:18,282 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 16:18:18,688 INFO: ✅ Evo2 native core verified (forward pass OK)
+2026-01-19 16:18:18,688 INFO: ✅ FlashAttention + TransformerEngine active
+2026-01-19 16:18:18,688 INFO: Model class: <class 'evo2.models.Evo2'>
+2026-01-19 16:18:18,688 INFO: Core class: <class 'vortex.model.model.StripedHyena'>
+2026-01-19 16:18:18,688 INFO: Execution path: Evo2 native (StripedHyena)
+2026-01-19 16:18:19,048 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 16:18:19,058 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 16:18:19,301 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:18:19,947 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:18:20,162 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 16:18:20,388 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 16:18:20,791 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 16:18:21,070 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 16:18:21,298 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 16:18:21,324 INFO: Shuffled dataset with seed=42
+2026-01-19 16:18:21,494 ERROR: Error processing variant 15: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:21,644 ERROR: Error processing variant 16: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:21,799 ERROR: Error processing variant 17: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:21,959 ERROR: Error processing variant 18: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:22,127 ERROR: Error processing variant 19: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:22,304 ERROR: Error processing variant 20: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:22,487 ERROR: Error processing variant 21: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:22,676 ERROR: Error processing variant 22: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:22,865 ERROR: Error processing variant 23: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:23,064 ERROR: Error processing variant 24: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:23,275 ERROR: Error processing variant 25: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:23,489 ERROR: Error processing variant 26: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:23,711 ERROR: Error processing variant 27: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:23,944 ERROR: Error processing variant 28: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:24,181 ERROR: Error processing variant 29: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:24,429 ERROR: Error processing variant 30: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:24,685 ERROR: Error processing variant 31: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:24,948 ERROR: Error processing variant 32: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:25,217 ERROR: Error processing variant 33: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:25,491 ERROR: Error processing variant 34: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:25,768 ERROR: Error processing variant 35: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:26,054 ERROR: Error processing variant 36: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:26,353 ERROR: Error processing variant 37: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:26,658 ERROR: Error processing variant 38: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:26,970 ERROR: Error processing variant 39: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:27,288 ERROR: Error processing variant 40: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:27,618 ERROR: Error processing variant 41: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:27,950 ERROR: Error processing variant 42: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:28,295 ERROR: Error processing variant 43: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:28,642 ERROR: Error processing variant 44: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:29,003 ERROR: Error processing variant 45: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:29,373 ERROR: Error processing variant 46: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:29,747 ERROR: Error processing variant 47: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:30,130 ERROR: Error processing variant 48: Got unsupported ScalarType BFloat16
+2026-01-19 16:18:30,514 ERROR: Error processing variant 49: Got unsupported ScalarType BFloat16
+2026-01-19 16:19:53,891 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 16:19:56,480 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 16:19:56,490 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 16:19:56,641 INFO: Initializing 32 blocks...
+2026-01-19 16:19:56,642 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 16:19:56,659 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 16:19:56,659 INFO: Parameter count for block 0: 202426112
+2026-01-19 16:19:56,661 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 16:19:56,661 INFO: Parameter count for block 1: 202461184
+2026-01-19 16:19:56,663 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 16:19:56,663 INFO: Parameter count for block 2: 202559488
+2026-01-19 16:19:56,708 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 16:19:56,708 INFO: Parameter count for block 3: 202387456
+2026-01-19 16:19:56,710 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 16:19:56,710 INFO: Parameter count for block 4: 202426112
+2026-01-19 16:19:56,712 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 16:19:56,712 INFO: Parameter count for block 5: 202461184
+2026-01-19 16:19:56,714 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 16:19:56,714 INFO: Parameter count for block 6: 202559488
+2026-01-19 16:19:56,716 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 16:19:56,716 INFO: Parameter count for block 7: 202426112
+2026-01-19 16:19:56,718 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 16:19:56,718 INFO: Parameter count for block 8: 202461184
+2026-01-19 16:19:56,720 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 16:19:56,720 INFO: Parameter count for block 9: 202559488
+2026-01-19 16:19:56,722 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 16:19:56,722 INFO: Parameter count for block 10: 202387456
+2026-01-19 16:19:56,724 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 16:19:56,724 INFO: Parameter count for block 11: 202426112
+2026-01-19 16:19:56,726 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 16:19:56,726 INFO: Parameter count for block 12: 202461184
+2026-01-19 16:19:56,728 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 16:19:56,728 INFO: Parameter count for block 13: 202559488
+2026-01-19 16:19:56,729 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 16:19:56,730 INFO: Parameter count for block 14: 202426112
+2026-01-19 16:19:56,731 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 16:19:56,732 INFO: Parameter count for block 15: 202461184
+2026-01-19 16:19:56,733 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 16:19:56,734 INFO: Parameter count for block 16: 202559488
+2026-01-19 16:19:56,735 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 16:19:56,735 INFO: Parameter count for block 17: 202387456
+2026-01-19 16:19:56,737 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 16:19:56,737 INFO: Parameter count for block 18: 202426112
+2026-01-19 16:19:56,739 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 16:19:56,739 INFO: Parameter count for block 19: 202461184
+2026-01-19 16:19:56,741 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 16:19:56,741 INFO: Parameter count for block 20: 202559488
+2026-01-19 16:19:56,743 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 16:19:56,743 INFO: Parameter count for block 21: 202426112
+2026-01-19 16:19:56,745 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 16:19:56,745 INFO: Parameter count for block 22: 202461184
+2026-01-19 16:19:56,747 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 16:19:56,748 INFO: Parameter count for block 23: 202559488
+2026-01-19 16:19:56,749 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 16:19:56,750 INFO: Parameter count for block 24: 202387456
+2026-01-19 16:19:56,751 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 16:19:56,752 INFO: Parameter count for block 25: 202426112
+2026-01-19 16:19:56,754 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 16:19:56,754 INFO: Parameter count for block 26: 202461184
+2026-01-19 16:19:56,756 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 16:19:56,756 INFO: Parameter count for block 27: 202559488
+2026-01-19 16:19:56,758 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 16:19:56,758 INFO: Parameter count for block 28: 202426112
+2026-01-19 16:19:56,760 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 16:19:56,760 INFO: Parameter count for block 29: 202461184
+2026-01-19 16:19:56,762 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 16:19:56,762 INFO: Parameter count for block 30: 202559488
+2026-01-19 16:19:56,764 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 16:19:56,764 INFO: Parameter count for block 31: 202387456
+2026-01-19 16:19:56,764 INFO: Initialized model
+2026-01-19 16:19:56,764 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 16:19:58,958 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 16:19:59,767 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 16:20:00,175 INFO: ✅ Evo2 native core verified (forward pass OK)
+2026-01-19 16:20:00,175 INFO: ✅ FlashAttention + TransformerEngine active
+2026-01-19 16:20:00,175 INFO: Model class: <class 'evo2.models.Evo2'>
+2026-01-19 16:20:00,175 INFO: Core class: <class 'vortex.model.model.StripedHyena'>
+2026-01-19 16:20:00,175 INFO: Execution path: Evo2 native (StripedHyena)
+2026-01-19 16:20:00,543 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 16:20:00,552 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 16:20:00,783 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:20:01,390 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:20:01,602 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 16:20:01,823 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 16:20:02,325 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 16:20:02,555 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 16:20:02,776 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 16:20:02,821 INFO: Shuffled dataset with seed=42
+2026-01-19 16:20:03,022 INFO: ✓ Debug var_0: ref=-27.1250, var=-19.2500, delta=7.8750
+2026-01-19 16:20:03,022 INFO: ✓ Debug var_1: ref=-27.5000, var=-27.1250, delta=0.3750
+2026-01-19 16:20:03,022 INFO: ✓ Debug var_2: ref=-27.5000, var=-19.2500, delta=8.2500
+2026-01-19 16:20:03,422 INFO: 
+✓ Delta Statistics:
+2026-01-19 16:20:03,422 INFO:   Mean: 2.7975
+2026-01-19 16:20:03,423 INFO:   Std: 5.5633
+2026-01-19 16:20:03,423 INFO:   Min: -8.2500
+2026-01-19 16:20:03,423 INFO:   Max: 8.2500
+2026-01-19 16:22:14,985 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 16:22:17,925 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 16:22:17,936 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 16:22:18,108 INFO: Initializing 32 blocks...
+2026-01-19 16:22:18,108 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 16:22:18,127 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 16:22:18,127 INFO: Parameter count for block 0: 202426112
+2026-01-19 16:22:18,129 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 16:22:18,129 INFO: Parameter count for block 1: 202461184
+2026-01-19 16:22:18,131 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 16:22:18,132 INFO: Parameter count for block 2: 202559488
+2026-01-19 16:22:18,177 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 16:22:18,177 INFO: Parameter count for block 3: 202387456
+2026-01-19 16:22:18,179 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 16:22:18,179 INFO: Parameter count for block 4: 202426112
+2026-01-19 16:22:18,181 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 16:22:18,181 INFO: Parameter count for block 5: 202461184
+2026-01-19 16:22:18,183 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 16:22:18,183 INFO: Parameter count for block 6: 202559488
+2026-01-19 16:22:18,185 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 16:22:18,185 INFO: Parameter count for block 7: 202426112
+2026-01-19 16:22:18,187 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 16:22:18,187 INFO: Parameter count for block 8: 202461184
+2026-01-19 16:22:18,189 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 16:22:18,189 INFO: Parameter count for block 9: 202559488
+2026-01-19 16:22:18,191 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 16:22:18,191 INFO: Parameter count for block 10: 202387456
+2026-01-19 16:22:18,193 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 16:22:18,193 INFO: Parameter count for block 11: 202426112
+2026-01-19 16:22:18,195 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 16:22:18,195 INFO: Parameter count for block 12: 202461184
+2026-01-19 16:22:18,197 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 16:22:18,197 INFO: Parameter count for block 13: 202559488
+2026-01-19 16:22:18,199 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 16:22:18,199 INFO: Parameter count for block 14: 202426112
+2026-01-19 16:22:18,201 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 16:22:18,201 INFO: Parameter count for block 15: 202461184
+2026-01-19 16:22:18,203 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 16:22:18,203 INFO: Parameter count for block 16: 202559488
+2026-01-19 16:22:18,205 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 16:22:18,205 INFO: Parameter count for block 17: 202387456
+2026-01-19 16:22:18,207 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 16:22:18,207 INFO: Parameter count for block 18: 202426112
+2026-01-19 16:22:18,209 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 16:22:18,209 INFO: Parameter count for block 19: 202461184
+2026-01-19 16:22:18,211 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 16:22:18,211 INFO: Parameter count for block 20: 202559488
+2026-01-19 16:22:18,213 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 16:22:18,213 INFO: Parameter count for block 21: 202426112
+2026-01-19 16:22:18,215 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 16:22:18,215 INFO: Parameter count for block 22: 202461184
+2026-01-19 16:22:18,217 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 16:22:18,217 INFO: Parameter count for block 23: 202559488
+2026-01-19 16:22:18,219 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 16:22:18,219 INFO: Parameter count for block 24: 202387456
+2026-01-19 16:22:18,221 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 16:22:18,221 INFO: Parameter count for block 25: 202426112
+2026-01-19 16:22:18,223 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 16:22:18,223 INFO: Parameter count for block 26: 202461184
+2026-01-19 16:22:18,225 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 16:22:18,225 INFO: Parameter count for block 27: 202559488
+2026-01-19 16:22:18,227 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 16:22:18,227 INFO: Parameter count for block 28: 202426112
+2026-01-19 16:22:18,229 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 16:22:18,229 INFO: Parameter count for block 29: 202461184
+2026-01-19 16:22:18,231 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 16:22:18,231 INFO: Parameter count for block 30: 202559488
+2026-01-19 16:22:18,233 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 16:22:18,233 INFO: Parameter count for block 31: 202387456
+2026-01-19 16:22:18,233 INFO: Initialized model
+2026-01-19 16:22:18,233 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 16:22:20,428 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 16:22:21,300 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 16:22:21,708 INFO: ✅ Evo2 native core verified (forward pass OK)
+2026-01-19 16:22:21,708 INFO: ✅ FlashAttention + TransformerEngine active
+2026-01-19 16:22:21,708 INFO: Model class: <class 'evo2.models.Evo2'>
+2026-01-19 16:22:21,708 INFO: Core class: <class 'vortex.model.model.StripedHyena'>
+2026-01-19 16:22:21,708 INFO: Execution path: Evo2 native (StripedHyena)
+2026-01-19 16:22:22,071 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 16:22:22,082 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 16:22:22,294 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:22:22,294 WARNING: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-01-19 16:22:22,919 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:22:23,132 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 16:22:23,344 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 16:22:23,712 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 16:22:24,027 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 16:22:24,252 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 16:22:24,566 INFO: ✓ Debug var_0: ref=-19.2500, var=-27.5000, delta=-8.2500
+2026-01-19 16:22:24,566 INFO: ✓ Debug var_1: ref=-27.1250, var=-27.1250, delta=0.0000
+2026-01-19 16:22:24,566 INFO: ✓ Debug var_2: ref=-27.5000, var=-27.1250, delta=0.3750
+2026-01-19 16:22:28,413 INFO: Progress: 512/40976 (1.2%), rate=123.84 var/s, ETA~5.4 min
+2026-01-19 16:22:32,525 INFO: Progress: 1024/40976 (2.5%), rate=124.17 var/s, ETA~5.4 min
+2026-01-19 16:22:36,643 INFO: Progress: 1536/40976 (3.7%), rate=124.22 var/s, ETA~5.3 min
+2026-01-19 16:22:40,769 INFO: Progress: 2048/40976 (5.0%), rate=124.19 var/s, ETA~5.2 min
+2026-01-19 16:22:44,896 INFO: Progress: 2560/40976 (6.2%), rate=124.16 var/s, ETA~5.2 min
+2026-01-19 16:22:49,073 INFO: Progress: 3072/40976 (7.5%), rate=123.90 var/s, ETA~5.1 min
+2026-01-19 16:22:53,207 INFO: Progress: 3584/40976 (8.7%), rate=123.89 var/s, ETA~5.0 min
+2026-01-19 16:22:57,327 INFO: Progress: 4096/40976 (10.0%), rate=123.94 var/s, ETA~5.0 min
+2026-01-19 16:23:01,450 INFO: Progress: 4608/40976 (11.2%), rate=123.97 var/s, ETA~4.9 min
+2026-01-19 16:23:05,573 INFO: Progress: 5120/40976 (12.5%), rate=123.99 var/s, ETA~4.8 min
+2026-01-19 16:23:09,701 INFO: Progress: 5632/40976 (13.7%), rate=123.99 var/s, ETA~4.8 min
+2026-01-19 16:23:13,829 INFO: Progress: 6144/40976 (15.0%), rate=123.99 var/s, ETA~4.7 min
+2026-01-19 16:23:17,961 INFO: Progress: 6656/40976 (16.2%), rate=123.99 var/s, ETA~4.6 min
+2026-01-19 16:23:22,088 INFO: Progress: 7168/40976 (17.5%), rate=123.99 var/s, ETA~4.5 min
+2026-01-19 16:23:26,219 INFO: Progress: 7680/40976 (18.7%), rate=123.99 var/s, ETA~4.5 min
+2026-01-19 16:23:30,350 INFO: Progress: 8192/40976 (20.0%), rate=123.99 var/s, ETA~4.4 min
+2026-01-19 16:23:34,482 INFO: Progress: 8704/40976 (21.2%), rate=123.98 var/s, ETA~4.3 min
+2026-01-19 16:23:38,615 INFO: Progress: 9216/40976 (22.5%), rate=123.98 var/s, ETA~4.3 min
+2026-01-19 16:23:42,749 INFO: Progress: 9728/40976 (23.7%), rate=123.97 var/s, ETA~4.2 min
+2026-01-19 16:23:46,882 INFO: Progress: 10240/40976 (25.0%), rate=123.97 var/s, ETA~4.1 min
+2026-01-19 16:23:51,014 INFO: Progress: 10752/40976 (26.2%), rate=123.96 var/s, ETA~4.1 min
+2026-01-19 16:23:55,150 INFO: Progress: 11264/40976 (27.5%), rate=123.95 var/s, ETA~4.0 min
+2026-01-19 16:23:59,287 INFO: Progress: 11776/40976 (28.7%), rate=123.95 var/s, ETA~3.9 min
+2026-01-19 16:24:03,425 INFO: Progress: 12288/40976 (30.0%), rate=123.94 var/s, ETA~3.9 min
+2026-01-19 16:24:07,563 INFO: Progress: 12800/40976 (31.2%), rate=123.93 var/s, ETA~3.8 min
+2026-01-19 16:24:11,702 INFO: Progress: 13312/40976 (32.5%), rate=123.92 var/s, ETA~3.7 min
+2026-01-19 16:24:15,838 INFO: Progress: 13824/40976 (33.7%), rate=123.92 var/s, ETA~3.7 min
+2026-01-19 16:24:19,976 INFO: Progress: 14336/40976 (35.0%), rate=123.91 var/s, ETA~3.6 min
+2026-01-19 16:24:24,111 INFO: Progress: 14848/40976 (36.2%), rate=123.91 var/s, ETA~3.5 min
+2026-01-19 16:24:28,250 INFO: Progress: 15360/40976 (37.5%), rate=123.90 var/s, ETA~3.4 min
+2026-01-19 16:24:32,387 INFO: Progress: 15872/40976 (38.7%), rate=123.89 var/s, ETA~3.4 min
+2026-01-19 16:24:36,525 INFO: Progress: 16384/40976 (40.0%), rate=123.89 var/s, ETA~3.3 min
+2026-01-19 16:24:40,662 INFO: Progress: 16896/40976 (41.2%), rate=123.89 var/s, ETA~3.2 min
+2026-01-19 16:24:44,802 INFO: Progress: 17408/40976 (42.5%), rate=123.88 var/s, ETA~3.2 min
+2026-01-19 16:24:48,941 INFO: Progress: 17920/40976 (43.7%), rate=123.87 var/s, ETA~3.1 min
+2026-01-19 16:24:53,074 INFO: Progress: 18432/40976 (45.0%), rate=123.87 var/s, ETA~3.0 min
+2026-01-19 16:24:57,210 INFO: Progress: 18944/40976 (46.2%), rate=123.87 var/s, ETA~3.0 min
+2026-01-19 16:25:01,350 INFO: Progress: 19456/40976 (47.5%), rate=123.87 var/s, ETA~2.9 min
+2026-01-19 16:25:05,490 INFO: Progress: 19968/40976 (48.7%), rate=123.86 var/s, ETA~2.8 min
+2026-01-19 16:25:09,626 INFO: Progress: 20480/40976 (50.0%), rate=123.86 var/s, ETA~2.8 min
+2026-01-19 16:25:13,767 INFO: Progress: 20992/40976 (51.2%), rate=123.86 var/s, ETA~2.7 min
+2026-01-19 16:25:17,904 INFO: Progress: 21504/40976 (52.5%), rate=123.85 var/s, ETA~2.6 min
+2026-01-19 16:25:22,041 INFO: Progress: 22016/40976 (53.7%), rate=123.85 var/s, ETA~2.6 min
+2026-01-19 16:25:26,181 INFO: Progress: 22528/40976 (55.0%), rate=123.85 var/s, ETA~2.5 min
+2026-01-19 16:25:30,316 INFO: Progress: 23040/40976 (56.2%), rate=123.85 var/s, ETA~2.4 min
+2026-01-19 16:25:34,456 INFO: Progress: 23552/40976 (57.5%), rate=123.84 var/s, ETA~2.3 min
+2026-01-19 16:25:38,597 INFO: Progress: 24064/40976 (58.7%), rate=123.84 var/s, ETA~2.3 min
+2026-01-19 16:25:42,731 INFO: Progress: 24576/40976 (60.0%), rate=123.84 var/s, ETA~2.2 min
+2026-01-19 16:25:46,869 INFO: Progress: 25088/40976 (61.2%), rate=123.84 var/s, ETA~2.1 min
+2026-01-19 16:25:51,008 INFO: Progress: 25600/40976 (62.5%), rate=123.83 var/s, ETA~2.1 min
+2026-01-19 16:25:55,146 INFO: Progress: 26112/40976 (63.7%), rate=123.83 var/s, ETA~2.0 min
+2026-01-19 16:25:59,282 INFO: Progress: 26624/40976 (65.0%), rate=123.83 var/s, ETA~1.9 min
+2026-01-19 16:26:03,421 INFO: Progress: 27136/40976 (66.2%), rate=123.83 var/s, ETA~1.9 min
+2026-01-19 16:26:07,553 INFO: Progress: 27648/40976 (67.5%), rate=123.83 var/s, ETA~1.8 min
+2026-01-19 16:26:11,692 INFO: Progress: 28160/40976 (68.7%), rate=123.83 var/s, ETA~1.7 min
+2026-01-19 16:26:15,830 INFO: Progress: 28672/40976 (70.0%), rate=123.83 var/s, ETA~1.7 min
+2026-01-19 16:26:19,967 INFO: Progress: 29184/40976 (71.2%), rate=123.82 var/s, ETA~1.6 min
+2026-01-19 16:26:24,108 INFO: Progress: 29696/40976 (72.5%), rate=123.82 var/s, ETA~1.5 min
+2026-01-19 16:26:28,241 INFO: Progress: 30208/40976 (73.7%), rate=123.82 var/s, ETA~1.4 min
+2026-01-19 16:26:32,376 INFO: Progress: 30720/40976 (75.0%), rate=123.82 var/s, ETA~1.4 min
+2026-01-19 16:26:36,512 INFO: Progress: 31232/40976 (76.2%), rate=123.82 var/s, ETA~1.3 min
+2026-01-19 16:26:40,649 INFO: Progress: 31744/40976 (77.5%), rate=123.82 var/s, ETA~1.2 min
+2026-01-19 16:26:44,786 INFO: Progress: 32256/40976 (78.7%), rate=123.82 var/s, ETA~1.2 min
+2026-01-19 16:26:48,923 INFO: Progress: 32768/40976 (80.0%), rate=123.82 var/s, ETA~1.1 min
+2026-01-19 16:26:53,062 INFO: Progress: 33280/40976 (81.2%), rate=123.82 var/s, ETA~1.0 min
+2026-01-19 16:26:57,198 INFO: Progress: 33792/40976 (82.5%), rate=123.82 var/s, ETA~1.0 min
+2026-01-19 16:27:01,331 INFO: Progress: 34304/40976 (83.7%), rate=123.82 var/s, ETA~0.9 min
+2026-01-19 16:27:05,469 INFO: Progress: 34816/40976 (85.0%), rate=123.82 var/s, ETA~0.8 min
+2026-01-19 16:27:09,607 INFO: Progress: 35328/40976 (86.2%), rate=123.82 var/s, ETA~0.8 min
+2026-01-19 16:27:13,741 INFO: Progress: 35840/40976 (87.5%), rate=123.82 var/s, ETA~0.7 min
+2026-01-19 16:27:17,886 INFO: Progress: 36352/40976 (88.7%), rate=123.81 var/s, ETA~0.6 min
+2026-01-19 16:27:22,022 INFO: Progress: 36864/40976 (90.0%), rate=123.81 var/s, ETA~0.6 min
+2026-01-19 16:27:26,158 INFO: Progress: 37376/40976 (91.2%), rate=123.81 var/s, ETA~0.5 min
+2026-01-19 16:27:30,293 INFO: Progress: 37888/40976 (92.5%), rate=123.81 var/s, ETA~0.4 min
+2026-01-19 16:27:34,425 INFO: Progress: 38400/40976 (93.7%), rate=123.81 var/s, ETA~0.3 min
+2026-01-19 16:27:38,562 INFO: Progress: 38912/40976 (95.0%), rate=123.81 var/s, ETA~0.3 min
+2026-01-19 16:27:42,698 INFO: Progress: 39424/40976 (96.2%), rate=123.81 var/s, ETA~0.2 min
+2026-01-19 16:27:46,834 INFO: Progress: 39936/40976 (97.5%), rate=123.81 var/s, ETA~0.1 min
+2026-01-19 16:27:50,971 INFO: Progress: 40448/40976 (98.7%), rate=123.81 var/s, ETA~0.1 min
+2026-01-19 16:27:55,115 INFO: Progress: 40960/40976 (100.0%), rate=123.81 var/s, ETA~0.0 min
+2026-01-19 16:27:55,258 INFO: 
+✓ Delta Statistics:
+2026-01-19 16:27:55,259 INFO:   Mean: 0.6859
+2026-01-19 16:27:55,259 INFO:   Std: 5.5477
+2026-01-19 16:27:55,259 INFO:   Min: -8.2500
+2026-01-19 16:27:55,259 INFO:   Max: 8.2500
+2026-01-19 16:38:00,335 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 16:38:02,909 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 16:38:02,918 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 16:38:03,068 INFO: Initializing 32 blocks...
+2026-01-19 16:38:03,068 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 16:38:03,086 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 16:38:03,086 INFO: Parameter count for block 0: 202426112
+2026-01-19 16:38:03,088 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 16:38:03,088 INFO: Parameter count for block 1: 202461184
+2026-01-19 16:38:03,090 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 16:38:03,090 INFO: Parameter count for block 2: 202559488
+2026-01-19 16:38:03,134 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 16:38:03,134 INFO: Parameter count for block 3: 202387456
+2026-01-19 16:38:03,136 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 16:38:03,136 INFO: Parameter count for block 4: 202426112
+2026-01-19 16:38:03,138 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 16:38:03,138 INFO: Parameter count for block 5: 202461184
+2026-01-19 16:38:03,140 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 16:38:03,140 INFO: Parameter count for block 6: 202559488
+2026-01-19 16:38:03,142 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 16:38:03,142 INFO: Parameter count for block 7: 202426112
+2026-01-19 16:38:03,144 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 16:38:03,144 INFO: Parameter count for block 8: 202461184
+2026-01-19 16:38:03,146 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 16:38:03,146 INFO: Parameter count for block 9: 202559488
+2026-01-19 16:38:03,148 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 16:38:03,148 INFO: Parameter count for block 10: 202387456
+2026-01-19 16:38:03,150 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 16:38:03,150 INFO: Parameter count for block 11: 202426112
+2026-01-19 16:38:03,152 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 16:38:03,152 INFO: Parameter count for block 12: 202461184
+2026-01-19 16:38:03,154 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 16:38:03,154 INFO: Parameter count for block 13: 202559488
+2026-01-19 16:38:03,156 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 16:38:03,156 INFO: Parameter count for block 14: 202426112
+2026-01-19 16:38:03,158 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 16:38:03,158 INFO: Parameter count for block 15: 202461184
+2026-01-19 16:38:03,160 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 16:38:03,160 INFO: Parameter count for block 16: 202559488
+2026-01-19 16:38:03,162 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 16:38:03,162 INFO: Parameter count for block 17: 202387456
+2026-01-19 16:38:03,164 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 16:38:03,164 INFO: Parameter count for block 18: 202426112
+2026-01-19 16:38:03,166 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 16:38:03,166 INFO: Parameter count for block 19: 202461184
+2026-01-19 16:38:03,168 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 16:38:03,168 INFO: Parameter count for block 20: 202559488
+2026-01-19 16:38:03,170 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 16:38:03,170 INFO: Parameter count for block 21: 202426112
+2026-01-19 16:38:03,172 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 16:38:03,172 INFO: Parameter count for block 22: 202461184
+2026-01-19 16:38:03,174 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 16:38:03,174 INFO: Parameter count for block 23: 202559488
+2026-01-19 16:38:03,176 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 16:38:03,176 INFO: Parameter count for block 24: 202387456
+2026-01-19 16:38:03,178 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 16:38:03,178 INFO: Parameter count for block 25: 202426112
+2026-01-19 16:38:03,180 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 16:38:03,180 INFO: Parameter count for block 26: 202461184
+2026-01-19 16:38:03,182 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 16:38:03,182 INFO: Parameter count for block 27: 202559488
+2026-01-19 16:38:03,184 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 16:38:03,184 INFO: Parameter count for block 28: 202426112
+2026-01-19 16:38:03,186 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 16:38:03,186 INFO: Parameter count for block 29: 202461184
+2026-01-19 16:38:03,188 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 16:38:03,188 INFO: Parameter count for block 30: 202559488
+2026-01-19 16:38:03,190 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 16:38:03,190 INFO: Parameter count for block 31: 202387456
+2026-01-19 16:38:03,190 INFO: Initialized model
+2026-01-19 16:38:03,190 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 16:38:05,413 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 16:38:06,227 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 16:38:06,858 INFO: ✅ Evo2 native core verified (forward pass OK)
+2026-01-19 16:38:06,858 INFO: ✅ FlashAttention + TransformerEngine active
+2026-01-19 16:38:06,858 INFO: Model class: <class 'evo2.models.Evo2'>
+2026-01-19 16:38:06,859 INFO: Core class: <class 'vortex.model.model.StripedHyena'>
+2026-01-19 16:38:06,859 INFO: Execution path: Evo2 native (StripedHyena)
+2026-01-19 16:38:07,360 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 16:38:07,371 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 16:38:07,600 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:38:08,242 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 16:38:08,455 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 16:38:08,672 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 16:38:08,937 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 16:38:09,250 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 16:38:09,479 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 16:38:09,833 INFO: ✓ Debug var_0: ref=-19.2500, var=-27.5000, delta=-8.2500
+2026-01-19 16:38:09,833 INFO: ✓ Debug var_1: ref=-27.1250, var=-27.1250, delta=0.0000
+2026-01-19 16:38:09,833 INFO: ✓ Debug var_2: ref=-27.5000, var=-27.1250, delta=0.3750
+2026-01-19 16:38:13,707 INFO: Progress: 512/40976 (1.2%), rate=122.13 var/s, ETA~5.5 min
+2026-01-19 16:38:17,817 INFO: Progress: 1024/40976 (2.5%), rate=123.34 var/s, ETA~5.4 min
+2026-01-19 16:38:21,932 INFO: Progress: 1536/40976 (3.7%), rate=123.70 var/s, ETA~5.3 min
+2026-01-19 16:38:26,055 INFO: Progress: 2048/40976 (5.0%), rate=123.82 var/s, ETA~5.2 min
+2026-01-19 16:38:30,179 INFO: Progress: 2560/40976 (6.2%), rate=123.88 var/s, ETA~5.2 min
+2026-01-19 16:38:34,313 INFO: Progress: 3072/40976 (7.5%), rate=123.88 var/s, ETA~5.1 min
+2026-01-19 16:38:38,444 INFO: Progress: 3584/40976 (8.7%), rate=123.89 var/s, ETA~5.0 min
+2026-01-19 16:38:42,565 INFO: Progress: 4096/40976 (10.0%), rate=123.93 var/s, ETA~5.0 min
+2026-01-19 16:38:46,684 INFO: Progress: 4608/40976 (11.2%), rate=123.97 var/s, ETA~4.9 min
+2026-01-19 16:38:50,807 INFO: Progress: 5120/40976 (12.5%), rate=123.99 var/s, ETA~4.8 min
+2026-01-19 16:38:54,930 INFO: Progress: 5632/40976 (13.7%), rate=124.01 var/s, ETA~4.8 min
+2026-01-19 16:38:59,057 INFO: Progress: 6144/40976 (15.0%), rate=124.02 var/s, ETA~4.7 min
+2026-01-19 16:39:03,184 INFO: Progress: 6656/40976 (16.2%), rate=124.02 var/s, ETA~4.6 min
+2026-01-19 16:39:07,317 INFO: Progress: 7168/40976 (17.5%), rate=124.01 var/s, ETA~4.5 min
+2026-01-19 16:39:11,451 INFO: Progress: 7680/40976 (18.7%), rate=124.00 var/s, ETA~4.5 min
+2026-01-19 16:39:15,581 INFO: Progress: 8192/40976 (20.0%), rate=124.00 var/s, ETA~4.4 min
+2026-01-19 16:39:19,715 INFO: Progress: 8704/40976 (21.2%), rate=123.99 var/s, ETA~4.3 min
+2026-01-19 16:39:23,849 INFO: Progress: 9216/40976 (22.5%), rate=123.98 var/s, ETA~4.3 min
+2026-01-19 16:39:27,984 INFO: Progress: 9728/40976 (23.7%), rate=123.97 var/s, ETA~4.2 min
+2026-01-19 16:39:32,116 INFO: Progress: 10240/40976 (25.0%), rate=123.97 var/s, ETA~4.1 min
+2026-01-19 16:39:36,269 INFO: Progress: 10752/40976 (26.2%), rate=123.94 var/s, ETA~4.1 min
+2026-01-19 16:39:40,409 INFO: Progress: 11264/40976 (27.5%), rate=123.92 var/s, ETA~4.0 min
+2026-01-19 16:39:44,543 INFO: Progress: 11776/40976 (28.7%), rate=123.92 var/s, ETA~3.9 min
+2026-01-19 16:39:48,678 INFO: Progress: 12288/40976 (30.0%), rate=123.92 var/s, ETA~3.9 min
+2026-01-19 16:39:52,813 INFO: Progress: 12800/40976 (31.2%), rate=123.91 var/s, ETA~3.8 min
+2026-01-19 16:39:56,951 INFO: Progress: 13312/40976 (32.5%), rate=123.91 var/s, ETA~3.7 min
+2026-01-19 16:40:01,084 INFO: Progress: 13824/40976 (33.7%), rate=123.90 var/s, ETA~3.7 min
+2026-01-19 16:40:05,217 INFO: Progress: 14336/40976 (35.0%), rate=123.90 var/s, ETA~3.6 min
+2026-01-19 16:40:09,359 INFO: Progress: 14848/40976 (36.2%), rate=123.89 var/s, ETA~3.5 min
+2026-01-19 16:40:13,496 INFO: Progress: 15360/40976 (37.5%), rate=123.89 var/s, ETA~3.4 min
+2026-01-19 16:40:17,632 INFO: Progress: 15872/40976 (38.7%), rate=123.89 var/s, ETA~3.4 min
+2026-01-19 16:40:21,769 INFO: Progress: 16384/40976 (40.0%), rate=123.88 var/s, ETA~3.3 min
+2026-01-19 16:40:25,901 INFO: Progress: 16896/40976 (41.2%), rate=123.88 var/s, ETA~3.2 min
+2026-01-19 16:40:30,034 INFO: Progress: 17408/40976 (42.5%), rate=123.88 var/s, ETA~3.2 min
+2026-01-19 16:40:34,170 INFO: Progress: 17920/40976 (43.7%), rate=123.88 var/s, ETA~3.1 min
+2026-01-19 16:40:38,308 INFO: Progress: 18432/40976 (45.0%), rate=123.88 var/s, ETA~3.0 min
+2026-01-19 16:40:42,446 INFO: Progress: 18944/40976 (46.2%), rate=123.87 var/s, ETA~3.0 min
+2026-01-19 16:40:46,577 INFO: Progress: 19456/40976 (47.5%), rate=123.87 var/s, ETA~2.9 min
+2026-01-19 16:40:50,717 INFO: Progress: 19968/40976 (48.7%), rate=123.87 var/s, ETA~2.8 min
+2026-01-19 16:40:54,850 INFO: Progress: 20480/40976 (50.0%), rate=123.87 var/s, ETA~2.8 min
+2026-01-19 16:40:58,984 INFO: Progress: 20992/40976 (51.2%), rate=123.87 var/s, ETA~2.7 min
+2026-01-19 16:41:03,114 INFO: Progress: 21504/40976 (52.5%), rate=123.87 var/s, ETA~2.6 min
+2026-01-19 16:41:07,253 INFO: Progress: 22016/40976 (53.7%), rate=123.87 var/s, ETA~2.6 min
+2026-01-19 16:41:11,390 INFO: Progress: 22528/40976 (55.0%), rate=123.86 var/s, ETA~2.5 min
+2026-01-19 16:41:15,529 INFO: Progress: 23040/40976 (56.2%), rate=123.86 var/s, ETA~2.4 min
+2026-01-19 16:41:19,669 INFO: Progress: 23552/40976 (57.5%), rate=123.86 var/s, ETA~2.3 min
+2026-01-19 16:41:23,809 INFO: Progress: 24064/40976 (58.7%), rate=123.85 var/s, ETA~2.3 min
+2026-01-19 16:41:27,943 INFO: Progress: 24576/40976 (60.0%), rate=123.85 var/s, ETA~2.2 min
+2026-01-19 16:41:32,078 INFO: Progress: 25088/40976 (61.2%), rate=123.85 var/s, ETA~2.1 min
+2026-01-19 16:41:36,220 INFO: Progress: 25600/40976 (62.5%), rate=123.85 var/s, ETA~2.1 min
+2026-01-19 16:41:40,363 INFO: Progress: 26112/40976 (63.7%), rate=123.84 var/s, ETA~2.0 min
+2026-01-19 16:41:44,493 INFO: Progress: 26624/40976 (65.0%), rate=123.84 var/s, ETA~1.9 min
+2026-01-19 16:41:48,631 INFO: Progress: 27136/40976 (66.2%), rate=123.84 var/s, ETA~1.9 min
+2026-01-19 16:41:52,768 INFO: Progress: 27648/40976 (67.5%), rate=123.84 var/s, ETA~1.8 min
+2026-01-19 16:41:56,906 INFO: Progress: 28160/40976 (68.7%), rate=123.84 var/s, ETA~1.7 min
+2026-01-19 16:42:01,039 INFO: Progress: 28672/40976 (70.0%), rate=123.84 var/s, ETA~1.7 min
+2026-01-19 16:42:05,172 INFO: Progress: 29184/40976 (71.2%), rate=123.84 var/s, ETA~1.6 min
+2026-01-19 16:42:09,310 INFO: Progress: 29696/40976 (72.5%), rate=123.84 var/s, ETA~1.5 min
+2026-01-19 16:42:13,448 INFO: Progress: 30208/40976 (73.7%), rate=123.84 var/s, ETA~1.4 min
+2026-01-19 16:42:17,585 INFO: Progress: 30720/40976 (75.0%), rate=123.84 var/s, ETA~1.4 min
+2026-01-19 16:42:21,719 INFO: Progress: 31232/40976 (76.2%), rate=123.84 var/s, ETA~1.3 min
+2026-01-19 16:42:25,857 INFO: Progress: 31744/40976 (77.5%), rate=123.83 var/s, ETA~1.2 min
+2026-01-19 16:42:29,994 INFO: Progress: 32256/40976 (78.7%), rate=123.83 var/s, ETA~1.2 min
+2026-01-19 16:42:34,132 INFO: Progress: 32768/40976 (80.0%), rate=123.83 var/s, ETA~1.1 min
+2026-01-19 16:42:38,265 INFO: Progress: 33280/40976 (81.2%), rate=123.83 var/s, ETA~1.0 min
+2026-01-19 16:42:42,401 INFO: Progress: 33792/40976 (82.5%), rate=123.83 var/s, ETA~1.0 min
+2026-01-19 16:42:46,533 INFO: Progress: 34304/40976 (83.7%), rate=123.83 var/s, ETA~0.9 min
+2026-01-19 16:42:50,666 INFO: Progress: 34816/40976 (85.0%), rate=123.83 var/s, ETA~0.8 min
+2026-01-19 16:42:54,805 INFO: Progress: 35328/40976 (86.2%), rate=123.83 var/s, ETA~0.8 min
+2026-01-19 16:42:58,939 INFO: Progress: 35840/40976 (87.5%), rate=123.83 var/s, ETA~0.7 min
+2026-01-19 16:43:03,073 INFO: Progress: 36352/40976 (88.7%), rate=123.83 var/s, ETA~0.6 min
+2026-01-19 16:43:07,205 INFO: Progress: 36864/40976 (90.0%), rate=123.83 var/s, ETA~0.6 min
+2026-01-19 16:43:11,338 INFO: Progress: 37376/40976 (91.2%), rate=123.83 var/s, ETA~0.5 min
+2026-01-19 16:43:15,476 INFO: Progress: 37888/40976 (92.5%), rate=123.83 var/s, ETA~0.4 min
+2026-01-19 16:43:19,612 INFO: Progress: 38400/40976 (93.7%), rate=123.83 var/s, ETA~0.3 min
+2026-01-19 16:43:23,744 INFO: Progress: 38912/40976 (95.0%), rate=123.83 var/s, ETA~0.3 min
+2026-01-19 16:43:27,883 INFO: Progress: 39424/40976 (96.2%), rate=123.83 var/s, ETA~0.2 min
+2026-01-19 16:43:32,013 INFO: Progress: 39936/40976 (97.5%), rate=123.83 var/s, ETA~0.1 min
+2026-01-19 16:43:36,148 INFO: Progress: 40448/40976 (98.7%), rate=123.83 var/s, ETA~0.1 min
+2026-01-19 16:43:40,283 INFO: Progress: 40960/40976 (100.0%), rate=123.83 var/s, ETA~0.0 min
+2026-01-19 16:43:40,431 INFO: 
+✓ Delta Statistics:
+2026-01-19 16:43:40,431 INFO:   Mean: 0.6859
+2026-01-19 16:43:40,431 INFO:   Std: 5.5477
+2026-01-19 16:43:40,431 INFO:   Min: -8.2500
+2026-01-19 16:43:40,431 INFO:   Max: 8.2500

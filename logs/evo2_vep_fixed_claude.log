@@ -1,0 +1,847 @@
+2026-01-19 17:42:44,998 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 17:42:48,031 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 17:42:48,043 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 17:42:48,284 INFO: Initializing 32 blocks...
+2026-01-19 17:42:48,284 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 17:42:48,304 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 17:42:48,304 INFO: Parameter count for block 0: 202426112
+2026-01-19 17:42:48,306 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 17:42:48,306 INFO: Parameter count for block 1: 202461184
+2026-01-19 17:42:48,309 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 17:42:48,309 INFO: Parameter count for block 2: 202559488
+2026-01-19 17:42:48,356 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 17:42:48,356 INFO: Parameter count for block 3: 202387456
+2026-01-19 17:42:48,358 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 17:42:48,358 INFO: Parameter count for block 4: 202426112
+2026-01-19 17:42:48,360 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 17:42:48,360 INFO: Parameter count for block 5: 202461184
+2026-01-19 17:42:48,362 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 17:42:48,362 INFO: Parameter count for block 6: 202559488
+2026-01-19 17:42:48,364 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 17:42:48,365 INFO: Parameter count for block 7: 202426112
+2026-01-19 17:42:48,366 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 17:42:48,367 INFO: Parameter count for block 8: 202461184
+2026-01-19 17:42:48,369 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 17:42:48,369 INFO: Parameter count for block 9: 202559488
+2026-01-19 17:42:48,371 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 17:42:48,371 INFO: Parameter count for block 10: 202387456
+2026-01-19 17:42:48,373 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 17:42:48,373 INFO: Parameter count for block 11: 202426112
+2026-01-19 17:42:48,376 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 17:42:48,376 INFO: Parameter count for block 12: 202461184
+2026-01-19 17:42:48,378 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 17:42:48,378 INFO: Parameter count for block 13: 202559488
+2026-01-19 17:42:48,380 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 17:42:48,380 INFO: Parameter count for block 14: 202426112
+2026-01-19 17:42:48,382 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 17:42:48,382 INFO: Parameter count for block 15: 202461184
+2026-01-19 17:42:48,384 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 17:42:48,384 INFO: Parameter count for block 16: 202559488
+2026-01-19 17:42:48,386 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 17:42:48,386 INFO: Parameter count for block 17: 202387456
+2026-01-19 17:42:48,388 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 17:42:48,388 INFO: Parameter count for block 18: 202426112
+2026-01-19 17:42:48,390 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 17:42:48,391 INFO: Parameter count for block 19: 202461184
+2026-01-19 17:42:48,393 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 17:42:48,393 INFO: Parameter count for block 20: 202559488
+2026-01-19 17:42:48,395 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 17:42:48,395 INFO: Parameter count for block 21: 202426112
+2026-01-19 17:42:48,397 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 17:42:48,397 INFO: Parameter count for block 22: 202461184
+2026-01-19 17:42:48,399 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 17:42:48,399 INFO: Parameter count for block 23: 202559488
+2026-01-19 17:42:48,401 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 17:42:48,401 INFO: Parameter count for block 24: 202387456
+2026-01-19 17:42:48,403 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 17:42:48,403 INFO: Parameter count for block 25: 202426112
+2026-01-19 17:42:48,405 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 17:42:48,405 INFO: Parameter count for block 26: 202461184
+2026-01-19 17:42:48,407 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 17:42:48,408 INFO: Parameter count for block 27: 202559488
+2026-01-19 17:42:48,410 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 17:42:48,410 INFO: Parameter count for block 28: 202426112
+2026-01-19 17:42:48,412 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 17:42:48,412 INFO: Parameter count for block 29: 202461184
+2026-01-19 17:42:48,414 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 17:42:48,414 INFO: Parameter count for block 30: 202559488
+2026-01-19 17:42:48,416 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 17:42:48,416 INFO: Parameter count for block 31: 202387456
+2026-01-19 17:42:48,416 INFO: Initialized model
+2026-01-19 17:42:48,416 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 17:42:50,616 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 17:42:51,546 INFO: ✅ Evo2 model loaded successfully
+2026-01-19 17:42:52,295 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 17:42:52,297 WARNING: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-01-19 17:42:52,305 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 17:42:52,524 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 17:42:53,156 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 17:42:53,387 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 17:42:53,596 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 17:42:53,876 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 17:42:54,106 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 17:42:54,319 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 17:42:54,364 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,365 INFO: 
+✓ Variant 0: 1:69511 A>G
+2026-01-19 17:42:54,365 INFO:   Ref (first 80): TTCATGCGTTTAGTATTTGATAGTGAGCCTTTAACATTTAATCCGTCCTTCTATGAGCTCACAGCAATCTCCTCAAATAT
+2026-01-19 17:42:54,365 INFO:   Var (first 80): TTCATGCGTTTAGTATTTGATAGTGAGCCTTTAACATTTAATCCGTCCTTCTATGAGCTCACAGCAATCTCCTCAAATAT
+2026-01-19 17:42:54,365 INFO:   Length: 1001 bp
+2026-01-19 17:42:54,365 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,366 INFO: 
+✓ Variant 1: 1:953279 T>C
+2026-01-19 17:42:54,366 INFO:   Ref (first 80): CCTTTCTCACAATATTTTAAGATACGGCATTCTGTCTCATATAATGTGCTCGTCCGACCTGGTCGCTGGGAAGACAACAT
+2026-01-19 17:42:54,366 INFO:   Var (first 80): CCTTTCTCACAATATTTTAAGATACGGCATTCTGTCTCATATAATGTGCTCGTCCGACCTGGTCGCTGGGAAGACAACAT
+2026-01-19 17:42:54,366 INFO:   Length: 1001 bp
+2026-01-19 17:42:54,366 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,366 INFO: 
+✓ Variant 2: 1:973858 G>C
+2026-01-19 17:42:54,366 INFO:   Ref (first 80): TATGCATTCTAAGCATAGTTCTGTGGGGTTAAGCTTTTCGGGATAACACAGCGAATCTAGCTAATCATTGGCAAAGTTCA
+2026-01-19 17:42:54,366 INFO:   Var (first 80): TATGCATTCTAAGCATAGTTCTGTGGGGTTAAGCTTTTCGGGATAACACAGCGAATCTAGCTAATCATTGGCAAAGTTCA
+2026-01-19 17:42:54,366 INFO:   Length: 1001 bp
+2026-01-19 17:42:54,367 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,367 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,368 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,368 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,369 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,369 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,370 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,370 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,371 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,371 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,371 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,372 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,372 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:54,547 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 17:42:56,494 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,494 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,494 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,495 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,495 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,495 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,495 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,495 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,496 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,496 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,496 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,496 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,497 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,497 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,497 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:56,497 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,649 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,650 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,650 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,650 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,650 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,650 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,651 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,651 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,651 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,651 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,652 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,652 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,652 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,652 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,652 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:57,653 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,808 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,808 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,808 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,809 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,809 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,809 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,809 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,809 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,810 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,810 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,810 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,810 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,811 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,811 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,811 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:58,811 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,971 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,971 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,972 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,972 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,972 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,972 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,973 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,973 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,973 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,973 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,973 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,974 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,974 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,974 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,974 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:42:59,975 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,131 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,132 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,132 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,132 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,132 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,133 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,133 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,133 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,133 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,134 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,134 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,134 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,134 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,135 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,135 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:01,135 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:02,293 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:02,293 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:02,293 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:02,294 WARNING: Reference genome not found. Using fallback method.
+2026-01-19 17:43:02,610 INFO: 
+✓ Delta Statistics:
+2026-01-19 17:43:02,610 INFO:   Processed: 100 variants
+2026-01-19 17:43:02,610 INFO:   Mean: 0.000080
+2026-01-19 17:43:02,611 INFO:   Std: 0.001785
+2026-01-19 17:43:02,611 INFO:   Unique deltas: 3
+2026-01-19 17:51:41,037 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 17:51:44,000 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 17:51:44,010 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 17:51:44,156 INFO: Initializing 32 blocks...
+2026-01-19 17:51:44,156 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 17:51:44,173 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 17:51:44,174 INFO: Parameter count for block 0: 202426112
+2026-01-19 17:51:44,176 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 17:51:44,176 INFO: Parameter count for block 1: 202461184
+2026-01-19 17:51:44,178 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 17:51:44,178 INFO: Parameter count for block 2: 202559488
+2026-01-19 17:51:44,221 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 17:51:44,221 INFO: Parameter count for block 3: 202387456
+2026-01-19 17:51:44,223 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 17:51:44,223 INFO: Parameter count for block 4: 202426112
+2026-01-19 17:51:44,225 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 17:51:44,225 INFO: Parameter count for block 5: 202461184
+2026-01-19 17:51:44,227 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 17:51:44,227 INFO: Parameter count for block 6: 202559488
+2026-01-19 17:51:44,229 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 17:51:44,229 INFO: Parameter count for block 7: 202426112
+2026-01-19 17:51:44,231 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 17:51:44,231 INFO: Parameter count for block 8: 202461184
+2026-01-19 17:51:44,233 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 17:51:44,233 INFO: Parameter count for block 9: 202559488
+2026-01-19 17:51:44,235 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 17:51:44,235 INFO: Parameter count for block 10: 202387456
+2026-01-19 17:51:44,237 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 17:51:44,237 INFO: Parameter count for block 11: 202426112
+2026-01-19 17:51:44,240 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 17:51:44,240 INFO: Parameter count for block 12: 202461184
+2026-01-19 17:51:44,242 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 17:51:44,242 INFO: Parameter count for block 13: 202559488
+2026-01-19 17:51:44,244 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 17:51:44,244 INFO: Parameter count for block 14: 202426112
+2026-01-19 17:51:44,246 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 17:51:44,246 INFO: Parameter count for block 15: 202461184
+2026-01-19 17:51:44,248 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 17:51:44,248 INFO: Parameter count for block 16: 202559488
+2026-01-19 17:51:44,250 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 17:51:44,250 INFO: Parameter count for block 17: 202387456
+2026-01-19 17:51:44,252 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 17:51:44,252 INFO: Parameter count for block 18: 202426112
+2026-01-19 17:51:44,254 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 17:51:44,254 INFO: Parameter count for block 19: 202461184
+2026-01-19 17:51:44,256 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 17:51:44,256 INFO: Parameter count for block 20: 202559488
+2026-01-19 17:51:44,258 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 17:51:44,258 INFO: Parameter count for block 21: 202426112
+2026-01-19 17:51:44,260 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 17:51:44,260 INFO: Parameter count for block 22: 202461184
+2026-01-19 17:51:44,262 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 17:51:44,262 INFO: Parameter count for block 23: 202559488
+2026-01-19 17:51:44,264 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 17:51:44,264 INFO: Parameter count for block 24: 202387456
+2026-01-19 17:51:44,266 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 17:51:44,266 INFO: Parameter count for block 25: 202426112
+2026-01-19 17:51:44,268 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 17:51:44,268 INFO: Parameter count for block 26: 202461184
+2026-01-19 17:51:44,270 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 17:51:44,270 INFO: Parameter count for block 27: 202559488
+2026-01-19 17:51:44,272 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 17:51:44,272 INFO: Parameter count for block 28: 202426112
+2026-01-19 17:51:44,274 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 17:51:44,274 INFO: Parameter count for block 29: 202461184
+2026-01-19 17:51:44,276 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 17:51:44,276 INFO: Parameter count for block 30: 202559488
+2026-01-19 17:51:44,278 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 17:51:44,278 INFO: Parameter count for block 31: 202387456
+2026-01-19 17:51:44,278 INFO: Initialized model
+2026-01-19 17:51:44,278 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 17:51:46,446 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 17:51:47,238 INFO: ✅ Evo2 model loaded successfully
+2026-01-19 17:51:47,734 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 17:51:47,743 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 17:51:47,964 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 17:51:48,563 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 17:51:48,775 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 17:51:48,992 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 17:51:49,274 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 17:51:49,609 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 17:51:49,822 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 17:51:49,852 INFO: Using cached genome: /home/avik/.cache/evo2_vep/hg38.fa
+2026-01-19 17:51:49,854 INFO: 
+✓ Variant 0: 1:69511 A>G
+2026-01-19 17:51:49,854 INFO:   Ref (first 80): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCT
+2026-01-19 17:51:49,854 INFO:   Var (first 80): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCT
+2026-01-19 17:51:49,854 INFO:   Length: 1002 bp
+2026-01-19 17:51:49,854 INFO: 
+✓ Variant 1: 1:953279 T>C
+2026-01-19 17:51:49,854 INFO:   Ref (first 80): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGA
+2026-01-19 17:51:49,854 INFO:   Var (first 80): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGA
+2026-01-19 17:51:49,854 INFO:   Length: 1002 bp
+2026-01-19 17:51:49,855 INFO: 
+✓ Variant 2: 1:973858 G>C
+2026-01-19 17:51:49,855 INFO:   Ref (first 80): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAG
+2026-01-19 17:51:49,855 INFO:   Var (first 80): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAG
+2026-01-19 17:51:49,855 INFO:   Length: 1002 bp
+2026-01-19 17:51:49,968 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 17:52:29,484 INFO: Progress: 512/1000 (12.92 var/s)
+2026-01-19 17:53:06,759 INFO: 
+✓ Delta Statistics:
+2026-01-19 17:53:06,759 INFO:   Processed: 1000 variants
+2026-01-19 17:53:06,759 INFO:   Mean: -0.008922
+2026-01-19 17:53:06,759 INFO:   Std: 0.018351
+2026-01-19 17:53:06,759 INFO:   Unique deltas: 32
+2026-01-19 17:59:07,725 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 17:59:10,961 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 17:59:10,971 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 17:59:11,134 INFO: Initializing 32 blocks...
+2026-01-19 17:59:11,134 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 17:59:11,155 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 17:59:11,155 INFO: Parameter count for block 0: 202426112
+2026-01-19 17:59:11,158 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 17:59:11,158 INFO: Parameter count for block 1: 202461184
+2026-01-19 17:59:11,160 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 17:59:11,161 INFO: Parameter count for block 2: 202559488
+2026-01-19 17:59:11,212 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 17:59:11,212 INFO: Parameter count for block 3: 202387456
+2026-01-19 17:59:11,214 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 17:59:11,214 INFO: Parameter count for block 4: 202426112
+2026-01-19 17:59:11,217 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 17:59:11,217 INFO: Parameter count for block 5: 202461184
+2026-01-19 17:59:11,219 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 17:59:11,219 INFO: Parameter count for block 6: 202559488
+2026-01-19 17:59:11,222 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 17:59:11,222 INFO: Parameter count for block 7: 202426112
+2026-01-19 17:59:11,224 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 17:59:11,224 INFO: Parameter count for block 8: 202461184
+2026-01-19 17:59:11,227 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 17:59:11,227 INFO: Parameter count for block 9: 202559488
+2026-01-19 17:59:11,229 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 17:59:11,229 INFO: Parameter count for block 10: 202387456
+2026-01-19 17:59:11,232 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 17:59:11,232 INFO: Parameter count for block 11: 202426112
+2026-01-19 17:59:11,235 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 17:59:11,235 INFO: Parameter count for block 12: 202461184
+2026-01-19 17:59:11,238 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 17:59:11,238 INFO: Parameter count for block 13: 202559488
+2026-01-19 17:59:11,240 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 17:59:11,240 INFO: Parameter count for block 14: 202426112
+2026-01-19 17:59:11,243 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 17:59:11,243 INFO: Parameter count for block 15: 202461184
+2026-01-19 17:59:11,245 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 17:59:11,245 INFO: Parameter count for block 16: 202559488
+2026-01-19 17:59:11,247 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 17:59:11,248 INFO: Parameter count for block 17: 202387456
+2026-01-19 17:59:11,250 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 17:59:11,250 INFO: Parameter count for block 18: 202426112
+2026-01-19 17:59:11,252 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 17:59:11,252 INFO: Parameter count for block 19: 202461184
+2026-01-19 17:59:11,255 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 17:59:11,255 INFO: Parameter count for block 20: 202559488
+2026-01-19 17:59:11,257 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 17:59:11,257 INFO: Parameter count for block 21: 202426112
+2026-01-19 17:59:11,260 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 17:59:11,260 INFO: Parameter count for block 22: 202461184
+2026-01-19 17:59:11,262 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 17:59:11,262 INFO: Parameter count for block 23: 202559488
+2026-01-19 17:59:11,265 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 17:59:11,265 INFO: Parameter count for block 24: 202387456
+2026-01-19 17:59:11,267 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 17:59:11,267 INFO: Parameter count for block 25: 202426112
+2026-01-19 17:59:11,270 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 17:59:11,270 INFO: Parameter count for block 26: 202461184
+2026-01-19 17:59:11,272 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 17:59:11,272 INFO: Parameter count for block 27: 202559488
+2026-01-19 17:59:11,275 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 17:59:11,275 INFO: Parameter count for block 28: 202426112
+2026-01-19 17:59:11,277 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 17:59:11,277 INFO: Parameter count for block 29: 202461184
+2026-01-19 17:59:11,280 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 17:59:11,280 INFO: Parameter count for block 30: 202559488
+2026-01-19 17:59:11,282 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 17:59:11,282 INFO: Parameter count for block 31: 202387456
+2026-01-19 17:59:11,283 INFO: Initialized model
+2026-01-19 17:59:11,283 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 17:59:13,767 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 17:59:14,508 INFO: ✅ Evo2 model loaded successfully
+2026-01-19 17:59:15,107 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 17:59:15,115 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 17:59:15,336 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 17:59:15,922 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 17:59:16,135 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 17:59:16,406 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 17:59:16,660 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 17:59:16,892 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 17:59:17,114 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 17:59:17,149 INFO: Using cached genome: /home/avik/.cache/evo2_vep/hg38.fa
+2026-01-19 17:59:17,151 INFO: 
+✓ Variant 0: 1:69511 A>G
+2026-01-19 17:59:17,152 INFO:   Ref (first 80): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCT
+2026-01-19 17:59:17,152 INFO:   Var (first 80): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCT
+2026-01-19 17:59:17,152 INFO:   Length: 1002 bp
+2026-01-19 17:59:17,152 INFO: 
+✓ Variant 1: 1:953279 T>C
+2026-01-19 17:59:17,152 INFO:   Ref (first 80): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGA
+2026-01-19 17:59:17,152 INFO:   Var (first 80): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGA
+2026-01-19 17:59:17,152 INFO:   Length: 1002 bp
+2026-01-19 17:59:17,152 INFO: 
+✓ Variant 2: 1:973858 G>C
+2026-01-19 17:59:17,152 INFO:   Ref (first 80): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAG
+2026-01-19 17:59:17,152 INFO:   Var (first 80): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAG
+2026-01-19 17:59:17,152 INFO:   Length: 1002 bp
+2026-01-19 17:59:17,293 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 17:59:56,824 INFO: Progress: 512/1000 (12.91 var/s)
+2026-01-19 18:00:34,079 INFO: 
+✓ Delta Statistics:
+2026-01-19 18:00:34,080 INFO:   Processed: 1000 variants
+2026-01-19 18:00:34,080 INFO:   Mean: -0.008922
+2026-01-19 18:00:34,080 INFO:   Std: 0.018351
+2026-01-19 18:00:34,080 INFO:   Unique deltas: 32
+2026-01-19 18:04:12,130 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 18:04:15,053 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 18:04:15,062 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 18:04:15,200 INFO: Initializing 32 blocks...
+2026-01-19 18:04:15,200 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 18:04:15,218 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 18:04:15,218 INFO: Parameter count for block 0: 202426112
+2026-01-19 18:04:15,220 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 18:04:15,220 INFO: Parameter count for block 1: 202461184
+2026-01-19 18:04:15,222 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 18:04:15,223 INFO: Parameter count for block 2: 202559488
+2026-01-19 18:04:15,266 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 18:04:15,266 INFO: Parameter count for block 3: 202387456
+2026-01-19 18:04:15,268 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 18:04:15,268 INFO: Parameter count for block 4: 202426112
+2026-01-19 18:04:15,270 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 18:04:15,270 INFO: Parameter count for block 5: 202461184
+2026-01-19 18:04:15,272 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 18:04:15,272 INFO: Parameter count for block 6: 202559488
+2026-01-19 18:04:15,274 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 18:04:15,274 INFO: Parameter count for block 7: 202426112
+2026-01-19 18:04:15,275 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 18:04:15,276 INFO: Parameter count for block 8: 202461184
+2026-01-19 18:04:15,278 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 18:04:15,278 INFO: Parameter count for block 9: 202559488
+2026-01-19 18:04:15,280 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 18:04:15,280 INFO: Parameter count for block 10: 202387456
+2026-01-19 18:04:15,281 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 18:04:15,282 INFO: Parameter count for block 11: 202426112
+2026-01-19 18:04:15,284 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 18:04:15,284 INFO: Parameter count for block 12: 202461184
+2026-01-19 18:04:15,286 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 18:04:15,286 INFO: Parameter count for block 13: 202559488
+2026-01-19 18:04:15,288 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 18:04:15,288 INFO: Parameter count for block 14: 202426112
+2026-01-19 18:04:15,290 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 18:04:15,290 INFO: Parameter count for block 15: 202461184
+2026-01-19 18:04:15,292 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 18:04:15,292 INFO: Parameter count for block 16: 202559488
+2026-01-19 18:04:15,294 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 18:04:15,294 INFO: Parameter count for block 17: 202387456
+2026-01-19 18:04:15,296 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 18:04:15,296 INFO: Parameter count for block 18: 202426112
+2026-01-19 18:04:15,297 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 18:04:15,298 INFO: Parameter count for block 19: 202461184
+2026-01-19 18:04:15,300 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 18:04:15,300 INFO: Parameter count for block 20: 202559488
+2026-01-19 18:04:15,301 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 18:04:15,302 INFO: Parameter count for block 21: 202426112
+2026-01-19 18:04:15,303 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 18:04:15,304 INFO: Parameter count for block 22: 202461184
+2026-01-19 18:04:15,305 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 18:04:15,306 INFO: Parameter count for block 23: 202559488
+2026-01-19 18:04:15,307 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 18:04:15,307 INFO: Parameter count for block 24: 202387456
+2026-01-19 18:04:15,309 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 18:04:15,309 INFO: Parameter count for block 25: 202426112
+2026-01-19 18:04:15,311 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 18:04:15,311 INFO: Parameter count for block 26: 202461184
+2026-01-19 18:04:15,313 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 18:04:15,313 INFO: Parameter count for block 27: 202559488
+2026-01-19 18:04:15,315 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 18:04:15,315 INFO: Parameter count for block 28: 202426112
+2026-01-19 18:04:15,317 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 18:04:15,317 INFO: Parameter count for block 29: 202461184
+2026-01-19 18:04:15,319 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 18:04:15,319 INFO: Parameter count for block 30: 202559488
+2026-01-19 18:04:15,320 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 18:04:15,321 INFO: Parameter count for block 31: 202387456
+2026-01-19 18:04:15,321 INFO: Initialized model
+2026-01-19 18:04:15,321 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 18:04:17,484 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 18:04:18,135 INFO: ✅ Evo2 model loaded successfully
+2026-01-19 18:04:18,682 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 18:04:18,691 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 18:04:18,902 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 18:04:19,526 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 18:04:19,741 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 18:04:19,987 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 18:04:20,572 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 18:04:20,797 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 18:04:21,012 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 18:04:21,048 INFO: ✅ Loading reference genome: /home/avik/.cache/evo2_vep/hg38.fa
+2026-01-19 18:04:21,050 INFO: ✅ Genome loaded with 455 chromosomes
+2026-01-19 18:04:21,050 INFO: ✅ Using real genomic sequences from hg38
+2026-01-19 18:04:21,051 INFO: 
+✓ Variant 0: 1:69511 A>G
+2026-01-19 18:04:21,051 INFO:   Source: Real genome
+2026-01-19 18:04:21,051 INFO:   Ref (first 100): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCTATGGTGACTGAATTCATTTT
+2026-01-19 18:04:21,051 INFO:   Var (first 100): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCTATGGTGACTGAATTCATTTT
+2026-01-19 18:04:21,051 INFO:   Length: 1001 bp
+2026-01-19 18:04:21,051 INFO: 
+✓ Variant 1: 1:953279 T>C
+2026-01-19 18:04:21,051 INFO:   Source: Real genome
+2026-01-19 18:04:21,051 INFO:   Ref (first 100): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGACGGGCAGTAGGACTGTACCC
+2026-01-19 18:04:21,051 INFO:   Var (first 100): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGACGGGCAGTAGGACTGTACCC
+2026-01-19 18:04:21,051 INFO:   Length: 1001 bp
+2026-01-19 18:04:21,052 INFO: 
+✓ Variant 2: 1:973858 G>C
+2026-01-19 18:04:21,052 INFO:   Source: Real genome
+2026-01-19 18:04:21,052 INFO:   Ref (first 100): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAGAGAAGGGGTGGCCTAGGCTG
+2026-01-19 18:04:21,052 INFO:   Var (first 100): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAGAGAAGGGGTGGCCTAGGCTG
+2026-01-19 18:04:21,052 INFO:   Length: 1001 bp
+2026-01-19 18:04:21,193 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 18:04:58,747 INFO: Progress: 512/1000 (13.58 var/s)
+2026-01-19 18:05:34,117 INFO: 
+✓ Processing Summary:
+2026-01-19 18:05:34,117 INFO:   Processed: 1000 variants
+2026-01-19 18:05:34,117 INFO:   Skipped: 0 variants
+2026-01-19 18:05:34,117 INFO:   Using: Real hg38 genome
+2026-01-19 18:05:34,117 INFO: 
+✓ Delta Statistics:
+2026-01-19 18:05:34,117 INFO:   Mean: -0.009167
+2026-01-19 18:05:34,117 INFO:   Std: 0.015712
+2026-01-19 18:05:34,117 INFO:   Min: -0.135864
+2026-01-19 18:05:34,117 INFO:   Max: 0.039960
+2026-01-19 18:05:34,118 INFO:   Unique deltas: 40
+2026-01-19 18:10:35,306 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 18:10:38,597 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 18:10:38,607 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 18:10:38,857 INFO: Initializing 32 blocks...
+2026-01-19 18:10:38,857 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 18:10:38,879 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 18:10:38,879 INFO: Parameter count for block 0: 202426112
+2026-01-19 18:10:38,882 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 18:10:38,882 INFO: Parameter count for block 1: 202461184
+2026-01-19 18:10:38,884 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 18:10:38,884 INFO: Parameter count for block 2: 202559488
+2026-01-19 18:10:38,955 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 18:10:38,956 INFO: Parameter count for block 3: 202387456
+2026-01-19 18:10:38,958 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 18:10:38,958 INFO: Parameter count for block 4: 202426112
+2026-01-19 18:10:38,960 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 18:10:38,960 INFO: Parameter count for block 5: 202461184
+2026-01-19 18:10:38,962 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 18:10:38,963 INFO: Parameter count for block 6: 202559488
+2026-01-19 18:10:38,964 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 18:10:38,965 INFO: Parameter count for block 7: 202426112
+2026-01-19 18:10:38,967 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 18:10:38,967 INFO: Parameter count for block 8: 202461184
+2026-01-19 18:10:38,969 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 18:10:38,970 INFO: Parameter count for block 9: 202559488
+2026-01-19 18:10:38,972 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 18:10:38,972 INFO: Parameter count for block 10: 202387456
+2026-01-19 18:10:38,973 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 18:10:38,974 INFO: Parameter count for block 11: 202426112
+2026-01-19 18:10:38,976 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 18:10:38,976 INFO: Parameter count for block 12: 202461184
+2026-01-19 18:10:38,978 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 18:10:38,978 INFO: Parameter count for block 13: 202559488
+2026-01-19 18:10:38,980 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 18:10:38,980 INFO: Parameter count for block 14: 202426112
+2026-01-19 18:10:38,982 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 18:10:38,982 INFO: Parameter count for block 15: 202461184
+2026-01-19 18:10:38,984 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 18:10:38,984 INFO: Parameter count for block 16: 202559488
+2026-01-19 18:10:38,986 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 18:10:38,986 INFO: Parameter count for block 17: 202387456
+2026-01-19 18:10:38,988 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 18:10:38,988 INFO: Parameter count for block 18: 202426112
+2026-01-19 18:10:38,990 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 18:10:38,990 INFO: Parameter count for block 19: 202461184
+2026-01-19 18:10:38,992 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 18:10:38,992 INFO: Parameter count for block 20: 202559488
+2026-01-19 18:10:38,994 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 18:10:38,994 INFO: Parameter count for block 21: 202426112
+2026-01-19 18:10:38,996 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 18:10:38,996 INFO: Parameter count for block 22: 202461184
+2026-01-19 18:10:38,998 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 18:10:38,998 INFO: Parameter count for block 23: 202559488
+2026-01-19 18:10:39,000 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 18:10:39,000 INFO: Parameter count for block 24: 202387456
+2026-01-19 18:10:39,002 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 18:10:39,002 INFO: Parameter count for block 25: 202426112
+2026-01-19 18:10:39,004 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 18:10:39,004 INFO: Parameter count for block 26: 202461184
+2026-01-19 18:10:39,006 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 18:10:39,006 INFO: Parameter count for block 27: 202559488
+2026-01-19 18:10:39,008 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 18:10:39,008 INFO: Parameter count for block 28: 202426112
+2026-01-19 18:10:39,010 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 18:10:39,010 INFO: Parameter count for block 29: 202461184
+2026-01-19 18:10:39,012 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 18:10:39,012 INFO: Parameter count for block 30: 202559488
+2026-01-19 18:10:39,014 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 18:10:39,014 INFO: Parameter count for block 31: 202387456
+2026-01-19 18:10:39,014 INFO: Initialized model
+2026-01-19 18:10:39,014 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 18:10:43,134 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 18:10:44,137 INFO: ✅ Evo2 model loaded successfully
+2026-01-19 18:10:44,626 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 18:10:44,635 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 18:10:44,872 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 18:10:45,474 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 18:10:45,686 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 18:10:45,907 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 18:10:46,174 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 18:10:46,422 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 18:10:46,648 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 18:10:46,682 INFO: ✅ Loading reference genome: /home/avik/.cache/evo2_vep/hg38.fa
+2026-01-19 18:10:46,684 INFO: ✅ Genome loaded with 455 chromosomes
+2026-01-19 18:10:46,684 INFO: ✅ Using real genomic sequences from hg38
+2026-01-19 18:10:46,685 INFO: 
+✓ Variant 0: 1:69511 A>G
+2026-01-19 18:10:46,685 INFO:   Source: Real genome
+2026-01-19 18:10:46,685 INFO:   Ref (first 100): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCTATGGTGACTGAATTCATTTT
+2026-01-19 18:10:46,685 INFO:   Var (first 100): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCTATGGTGACTGAATTCATTTT
+2026-01-19 18:10:46,685 INFO:   Length: 1001 bp
+2026-01-19 18:10:46,685 INFO: 
+✓ Variant 1: 1:953279 T>C
+2026-01-19 18:10:46,685 INFO:   Source: Real genome
+2026-01-19 18:10:46,685 INFO:   Ref (first 100): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGACGGGCAGTAGGACTGTACCC
+2026-01-19 18:10:46,685 INFO:   Var (first 100): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGACGGGCAGTAGGACTGTACCC
+2026-01-19 18:10:46,685 INFO:   Length: 1001 bp
+2026-01-19 18:10:46,686 INFO: 
+✓ Variant 2: 1:973858 G>C
+2026-01-19 18:10:46,686 INFO:   Source: Real genome
+2026-01-19 18:10:46,686 INFO:   Ref (first 100): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAGAGAAGGGGTGGCCTAGGCTG
+2026-01-19 18:10:46,686 INFO:   Var (first 100): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAGAGAAGGGGTGGCCTAGGCTG
+2026-01-19 18:10:46,686 INFO:   Length: 1001 bp
+2026-01-19 18:10:46,830 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 18:11:24,424 INFO: Progress: 512/1000 (13.57 var/s)
+2026-01-19 18:11:59,785 INFO: 
+✓ Processing Summary:
+2026-01-19 18:11:59,785 INFO:   Processed: 1000 variants
+2026-01-19 18:11:59,785 INFO:   Skipped: 0 variants
+2026-01-19 18:11:59,786 INFO:   Using: Real hg38 genome
+2026-01-19 18:11:59,786 INFO: 
+✓ Delta Statistics:
+2026-01-19 18:11:59,786 INFO:   Mean: -0.009167
+2026-01-19 18:11:59,786 INFO:   Std: 0.015712
+2026-01-19 18:11:59,786 INFO:   Min: -0.135864
+2026-01-19 18:11:59,786 INFO:   Max: 0.039960
+2026-01-19 18:11:59,786 INFO:   Unique deltas: 40
+2026-01-19 18:16:40,096 INFO: Loading Evo2 native model: evo2_7b_base
+2026-01-19 18:16:43,143 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 18:16:43,153 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 18:16:43,290 INFO: Initializing 32 blocks...
+2026-01-19 18:16:43,290 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 18:16:43,308 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 18:16:43,308 INFO: Parameter count for block 0: 202426112
+2026-01-19 18:16:43,310 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 18:16:43,310 INFO: Parameter count for block 1: 202461184
+2026-01-19 18:16:43,312 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 18:16:43,312 INFO: Parameter count for block 2: 202559488
+2026-01-19 18:16:43,356 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 18:16:43,356 INFO: Parameter count for block 3: 202387456
+2026-01-19 18:16:43,358 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 18:16:43,358 INFO: Parameter count for block 4: 202426112
+2026-01-19 18:16:43,360 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 18:16:43,360 INFO: Parameter count for block 5: 202461184
+2026-01-19 18:16:43,362 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 18:16:43,362 INFO: Parameter count for block 6: 202559488
+2026-01-19 18:16:43,364 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 18:16:43,364 INFO: Parameter count for block 7: 202426112
+2026-01-19 18:16:43,366 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 18:16:43,366 INFO: Parameter count for block 8: 202461184
+2026-01-19 18:16:43,369 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 18:16:43,369 INFO: Parameter count for block 9: 202559488
+2026-01-19 18:16:43,370 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 18:16:43,371 INFO: Parameter count for block 10: 202387456
+2026-01-19 18:16:43,372 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 18:16:43,372 INFO: Parameter count for block 11: 202426112
+2026-01-19 18:16:43,374 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 18:16:43,374 INFO: Parameter count for block 12: 202461184
+2026-01-19 18:16:43,376 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 18:16:43,376 INFO: Parameter count for block 13: 202559488
+2026-01-19 18:16:43,378 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 18:16:43,378 INFO: Parameter count for block 14: 202426112
+2026-01-19 18:16:43,380 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 18:16:43,380 INFO: Parameter count for block 15: 202461184
+2026-01-19 18:16:43,382 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 18:16:43,382 INFO: Parameter count for block 16: 202559488
+2026-01-19 18:16:43,384 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 18:16:43,384 INFO: Parameter count for block 17: 202387456
+2026-01-19 18:16:43,386 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 18:16:43,386 INFO: Parameter count for block 18: 202426112
+2026-01-19 18:16:43,388 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 18:16:43,388 INFO: Parameter count for block 19: 202461184
+2026-01-19 18:16:43,390 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 18:16:43,390 INFO: Parameter count for block 20: 202559488
+2026-01-19 18:16:43,392 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 18:16:43,392 INFO: Parameter count for block 21: 202426112
+2026-01-19 18:16:43,394 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 18:16:43,394 INFO: Parameter count for block 22: 202461184
+2026-01-19 18:16:43,396 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 18:16:43,396 INFO: Parameter count for block 23: 202559488
+2026-01-19 18:16:43,398 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 18:16:43,398 INFO: Parameter count for block 24: 202387456
+2026-01-19 18:16:43,399 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 18:16:43,400 INFO: Parameter count for block 25: 202426112
+2026-01-19 18:16:43,401 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 18:16:43,402 INFO: Parameter count for block 26: 202461184
+2026-01-19 18:16:43,403 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 18:16:43,403 INFO: Parameter count for block 27: 202559488
+2026-01-19 18:16:43,405 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 18:16:43,405 INFO: Parameter count for block 28: 202426112
+2026-01-19 18:16:43,407 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 18:16:43,407 INFO: Parameter count for block 29: 202461184
+2026-01-19 18:16:43,409 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 18:16:43,409 INFO: Parameter count for block 30: 202559488
+2026-01-19 18:16:43,411 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 18:16:43,411 INFO: Parameter count for block 31: 202387456
+2026-01-19 18:16:43,412 INFO: Initialized model
+2026-01-19 18:16:43,412 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 18:16:45,857 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 18:16:46,617 INFO: ✅ Evo2 model loaded successfully
+2026-01-19 18:16:47,028 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 18:16:47,059 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 18:16:47,286 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 18:16:47,887 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 18:16:48,130 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 18:16:48,377 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 18:16:48,708 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 18:16:48,955 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 18:16:49,238 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 18:16:49,267 INFO: ✅ Loading reference genome: /home/avik/.cache/evo2_vep/hg38.fa
+2026-01-19 18:16:49,269 INFO: ✅ Genome loaded with 455 chromosomes
+2026-01-19 18:16:49,269 INFO: ✅ Using real genomic sequences from hg38
+2026-01-19 18:16:49,270 INFO: 
+✓ Variant 0: 1:69511 A>G
+2026-01-19 18:16:49,270 INFO:   Source: Real genome
+2026-01-19 18:16:49,270 INFO:   Ref (first 100): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCTATGGTGACTGAATTCATTTT
+2026-01-19 18:16:49,270 INFO:   Var (first 100): ACTTCCTTCTCCTTCTCTTCTTCAAGGTAACTGCAGAGGCTATTTCCTGGAATGAATCAACGAGTGAAACGAATAACTCTATGGTGACTGAATTCATTTT
+2026-01-19 18:16:49,270 INFO:   Length: 1001 bp
+2026-01-19 18:16:49,270 INFO: 
+✓ Variant 1: 1:953279 T>C
+2026-01-19 18:16:49,270 INFO:   Source: Real genome
+2026-01-19 18:16:49,270 INFO:   Ref (first 100): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGACGGGCAGTAGGACTGTACCC
+2026-01-19 18:16:49,271 INFO:   Var (first 100): TGGGGCAGAAGCTCCTGCTGCACACTGGGCCCCTCTGGGGGCTGAGGGTCCCCACATGCAGGCCACCCATGGCTTGGGGACGGGCAGTAGGACTGTACCC
+2026-01-19 18:16:49,271 INFO:   Length: 1001 bp
+2026-01-19 18:16:49,271 INFO: 
+✓ Variant 2: 1:973858 G>C
+2026-01-19 18:16:49,271 INFO:   Source: Real genome
+2026-01-19 18:16:49,271 INFO:   Ref (first 100): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAGAGAAGGGGTGGCCTAGGCTG
+2026-01-19 18:16:49,271 INFO:   Var (first 100): CTGGTTCCCACCGTTCCGCACCACTGGTCTCTGTCTCTGGGCCCAGTTGTCCTGGAGCCACCCAGAGGCCTCTTGCACAGAGAAGGGGTGGCCTAGGCTG
+2026-01-19 18:16:49,271 INFO:   Length: 1001 bp
+2026-01-19 18:16:49,412 INFO: Fixup applied: Allocating cublas workspace for device=0
+2026-01-19 18:17:26,928 INFO: Progress: 512/40976 (13.60 var/s)
+2026-01-19 18:18:04,007 INFO: Progress: 1024/40976 (13.70 var/s)
+2026-01-19 18:18:41,135 INFO: Progress: 1536/40976 (13.73 var/s)
+2026-01-19 18:19:18,252 INFO: Progress: 2048/40976 (13.75 var/s)
+2026-01-19 18:19:55,414 INFO: Progress: 2560/40976 (13.75 var/s)
+2026-01-19 18:20:32,523 INFO: Progress: 3072/40976 (13.76 var/s)
+2026-01-19 18:21:09,649 INFO: Progress: 3584/40976 (13.76 var/s)
+2026-01-19 18:21:46,774 INFO: Progress: 4096/40976 (13.77 var/s)
+2026-01-19 18:22:23,899 INFO: Progress: 4608/40976 (13.77 var/s)
+2026-01-19 18:23:01,021 INFO: Progress: 5120/40976 (13.77 var/s)
+2026-01-19 18:23:38,141 INFO: Progress: 5632/40976 (13.77 var/s)
+2026-01-19 18:24:15,257 INFO: Progress: 6144/40976 (13.78 var/s)
+2026-01-19 18:24:52,368 INFO: Progress: 6656/40976 (13.78 var/s)
+2026-01-19 18:25:29,477 INFO: Progress: 7168/40976 (13.78 var/s)
+2026-01-19 18:26:06,612 INFO: Progress: 7680/40976 (13.78 var/s)
+2026-01-19 18:26:43,723 INFO: Progress: 8192/40976 (13.78 var/s)
+2026-01-19 18:27:20,855 INFO: Progress: 8704/40976 (13.78 var/s)
+2026-01-19 18:27:57,970 INFO: Progress: 9216/40976 (13.78 var/s)
+2026-01-19 18:28:35,106 INFO: Progress: 9728/40976 (13.78 var/s)
+2026-01-19 18:29:12,222 INFO: Progress: 10240/40976 (13.78 var/s)
+2026-01-19 18:29:49,324 INFO: Progress: 10752/40976 (13.78 var/s)
+2026-01-19 18:30:26,425 INFO: Progress: 11264/40976 (13.78 var/s)
+2026-01-19 18:31:03,561 INFO: Progress: 11776/40976 (13.78 var/s)
+2026-01-19 18:31:40,705 INFO: Progress: 12288/40976 (13.78 var/s)
+2026-01-19 18:32:17,828 INFO: Progress: 12800/40976 (13.78 var/s)
+2026-01-19 18:32:54,946 INFO: Progress: 13312/40976 (13.79 var/s)
+2026-01-19 18:33:32,066 INFO: Progress: 13824/40976 (13.79 var/s)
+2026-01-19 18:34:09,177 INFO: Progress: 14336/40976 (13.79 var/s)
+2026-01-19 18:34:46,280 INFO: Progress: 14848/40976 (13.79 var/s)
+2026-01-19 18:35:23,389 INFO: Progress: 15360/40976 (13.79 var/s)
+2026-01-19 18:36:00,501 INFO: Progress: 15872/40976 (13.79 var/s)
+2026-01-19 18:36:37,624 INFO: Progress: 16384/40976 (13.79 var/s)
+2026-01-19 18:37:14,736 INFO: Progress: 16896/40976 (13.79 var/s)
+2026-01-19 18:37:51,852 INFO: Progress: 17408/40976 (13.79 var/s)
+2026-01-19 18:38:28,958 INFO: Progress: 17920/40976 (13.79 var/s)
+2026-01-19 18:39:06,079 INFO: Progress: 18432/40976 (13.79 var/s)
+2026-01-19 18:39:43,201 INFO: Progress: 18944/40976 (13.79 var/s)
+2026-01-19 18:40:20,313 INFO: Progress: 19456/40976 (13.79 var/s)
+2026-01-19 18:40:57,437 INFO: Progress: 19968/40976 (13.79 var/s)
+2026-01-19 18:41:34,558 INFO: Progress: 20480/40976 (13.79 var/s)
+2026-01-19 18:42:11,674 INFO: Progress: 20992/40976 (13.79 var/s)
+2026-01-19 18:42:48,807 INFO: Progress: 21504/40976 (13.79 var/s)
+2026-01-19 18:43:25,929 INFO: Progress: 22016/40976 (13.79 var/s)
+2026-01-19 18:44:03,055 INFO: Progress: 22528/40976 (13.79 var/s)
+2026-01-19 18:44:40,164 INFO: Progress: 23040/40976 (13.79 var/s)
+2026-01-19 18:45:17,267 INFO: Progress: 23552/40976 (13.79 var/s)
+2026-01-19 18:45:54,375 INFO: Progress: 24064/40976 (13.79 var/s)
+2026-01-19 18:46:31,484 INFO: Progress: 24576/40976 (13.79 var/s)
+2026-01-19 18:47:08,597 INFO: Progress: 25088/40976 (13.79 var/s)
+2026-01-19 18:47:45,719 INFO: Progress: 25600/40976 (13.79 var/s)
+2026-01-19 18:48:22,837 INFO: Progress: 26112/40976 (13.79 var/s)
+2026-01-19 18:48:59,956 INFO: Progress: 26624/40976 (13.79 var/s)
+2026-01-19 18:49:37,076 INFO: Progress: 27136/40976 (13.79 var/s)
+2026-01-19 18:50:14,196 INFO: Progress: 27648/40976 (13.79 var/s)
+2026-01-19 18:50:51,335 INFO: Progress: 28160/40976 (13.79 var/s)
+2026-01-19 18:51:28,446 INFO: Progress: 28672/40976 (13.79 var/s)
+2026-01-19 18:52:05,575 INFO: Progress: 29184/40976 (13.79 var/s)
+2026-01-19 18:52:42,679 INFO: Progress: 29696/40976 (13.79 var/s)
+2026-01-19 18:53:19,782 INFO: Progress: 30208/40976 (13.79 var/s)
+2026-01-19 18:53:56,887 INFO: Progress: 30720/40976 (13.79 var/s)
+2026-01-19 18:54:34,009 INFO: Progress: 31232/40976 (13.79 var/s)
+2026-01-19 18:55:11,107 INFO: Progress: 31744/40976 (13.79 var/s)
+2026-01-19 18:55:48,232 INFO: Progress: 32256/40976 (13.79 var/s)
+2026-01-19 18:56:25,354 INFO: Progress: 32768/40976 (13.79 var/s)
+2026-01-19 18:57:02,446 INFO: Progress: 33280/40976 (13.79 var/s)
+2026-01-19 18:57:39,558 INFO: Progress: 33792/40976 (13.79 var/s)
+2026-01-19 18:58:16,672 INFO: Progress: 34304/40976 (13.79 var/s)
+2026-01-19 18:58:53,799 INFO: Progress: 34816/40976 (13.79 var/s)
+2026-01-19 18:59:30,918 INFO: Progress: 35328/40976 (13.79 var/s)
+2026-01-19 19:00:08,032 INFO: Progress: 35840/40976 (13.79 var/s)
+2026-01-19 19:00:45,151 INFO: Progress: 36352/40976 (13.79 var/s)
+2026-01-19 19:01:22,274 INFO: Progress: 36864/40976 (13.79 var/s)
+2026-01-19 19:01:59,374 INFO: Progress: 37376/40976 (13.79 var/s)
+2026-01-19 19:02:36,476 INFO: Progress: 37888/40976 (13.79 var/s)
+2026-01-19 19:03:13,589 INFO: Progress: 38400/40976 (13.79 var/s)
+2026-01-19 19:03:50,691 INFO: Progress: 38912/40976 (13.79 var/s)
+2026-01-19 19:04:27,818 INFO: Progress: 39424/40976 (13.79 var/s)
+2026-01-19 19:05:04,926 INFO: Progress: 39936/40976 (13.79 var/s)
+2026-01-19 19:05:42,033 INFO: Progress: 40448/40976 (13.79 var/s)
+2026-01-19 19:06:19,173 INFO: Progress: 40960/40976 (13.79 var/s)
+2026-01-19 19:06:20,355 INFO: 
+✓ Processing Summary:
+2026-01-19 19:06:20,355 INFO:   Processed: 40976 variants
+2026-01-19 19:06:20,355 INFO:   Skipped: 0 variants
+2026-01-19 19:06:20,355 INFO:   Using: Real hg38 genome
+2026-01-19 19:06:20,355 INFO: 
+✓ Delta Statistics:
+2026-01-19 19:06:20,357 INFO:   Mean: -0.012551
+2026-01-19 19:06:20,359 INFO:   Std: 0.018604
+2026-01-19 19:06:20,359 INFO:   Min: -0.323676
+2026-01-19 19:06:20,359 INFO:   Max: 0.095904
+2026-01-19 19:06:20,361 INFO:   Unique deltas: 133

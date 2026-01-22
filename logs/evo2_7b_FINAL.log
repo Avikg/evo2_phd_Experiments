@@ -1,0 +1,260 @@
+2026-01-19 15:49:40,271 INFO: Setting up mock...
+2026-01-19 15:49:40,272 INFO: 
+======================================================================
+2026-01-19 15:49:40,272 INFO: EVO2-7B ABSOLUTE FINAL WORKING VEP EVALUATION
+2026-01-19 15:49:40,272 INFO: Using tokenizer.tokenize() for UTF-8 byte tokenization
+2026-01-19 15:49:40,272 INFO: ======================================================================
+2026-01-19 15:49:40,272 INFO: 
+Loading evo2_7b_base...
+2026-01-19 15:49:40,835 INFO: HTTP Request: GET https://huggingface.co/api/models/arcinstitute/evo2_7b_base/revision/main "HTTP/1.1 200 OK"
+2026-01-19 15:49:40,840 ERROR: Downloading (incomplete total...): 0.00B [00:00, ?B/s]
+2026-01-19 15:49:40,844 ERROR: Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+2026-01-19 15:49:40,844 ERROR: [A
+2026-01-19 15:49:40,844 ERROR: Fetching 4 files: 100%|##########| 4/4 [00:00<00:00, 62137.84it/s]
+2026-01-19 15:49:40,845 ERROR: Download complete: : 0.00B [00:00, ?B/s]
+2026-01-19 15:49:40,845 INFO: Found complete file in repo: evo2_7b_base.pt
+2026-01-19 15:49:40,848 INFO: Initializing StripedHyena with config: {'model_name': 'shc-evo2-7b-8k-2T-v2', 'vocab_size': 512, 'hidden_size': 4096, 'num_filters': 4096, 'hcl_layer_idxs': [2, 6, 9, 13, 16, 20, 23, 27, 30], 'hcm_layer_idxs': [1, 5, 8, 12, 15, 19, 22, 26, 29], 'hcs_layer_idxs': [0, 4, 7, 11, 14, 18, 21, 25, 28], 'attn_layer_idxs': [3, 10, 17, 24, 31], 'hcm_filter_length': 128, 'hcl_filter_groups': 4096, 'hcm_filter_groups': 256, 'hcs_filter_groups': 256, 'hcs_filter_length': 7, 'num_layers': 32, 'short_filter_length': 3, 'num_attention_heads': 32, 'short_filter_bias': False, 'mlp_init_method': 'torch.nn.init.zeros_', 'mlp_output_init_method': 'torch.nn.init.zeros_', 'eps': 1e-06, 'state_size': 16, 'rotary_emb_base': 10000, 'make_vocab_size_divisible_by': 8, 'inner_size_multiple_of': 16, 'inner_mlp_size': 11008, 'log_intermediate_values': False, 'proj_groups': 1, 'hyena_filter_groups': 1, 'column_split_hyena': False, 'column_split': True, 'interleave': True, 'evo2_style_activations': True, 'model_parallel_size': 1, 'pipe_parallel_size': 1, 'tie_embeddings': True, 'mha_out_proj_bias': True, 'hyena_out_proj_bias': True, 'hyena_flip_x1x2': False, 'qkv_proj_bias': False, 'use_fp8_input_projections': False, 'max_seqlen': 32768, 'max_batch_size': 1, 'final_norm': True, 'use_flash_attn': True, 'use_flash_rmsnorm': False, 'use_flash_depthwise': False, 'use_flashfft': False, 'use_laughing_hyena': False, 'inference_mode': True, 'tokenizer_type': 'CharLevelTokenizer', 'prefill_style': 'fft', 'mlp_activation': 'gelu', 'print_activations': False, 'Loader': <class 'yaml.loader.FullLoader'>}
+2026-01-19 15:49:41,038 INFO: Initializing 32 blocks...
+2026-01-19 15:49:41,038 INFO: Distributing across 1 GPUs, approximately 32 layers per GPU
+2026-01-19 15:49:41,038 ERROR:   0%|          | 0/32 [00:00<?, ?it/s]
+2026-01-19 15:49:41,039 ERROR: [A
+2026-01-19 15:49:41,058 INFO: Assigned layer_idx=0 to device='cuda:0'
+2026-01-19 15:49:41,058 INFO: Parameter count for block 0: 202426112
+2026-01-19 15:49:41,060 INFO: Assigned layer_idx=1 to device='cuda:0'
+2026-01-19 15:49:41,060 INFO: Parameter count for block 1: 202461184
+2026-01-19 15:49:41,062 INFO: Assigned layer_idx=2 to device='cuda:0'
+2026-01-19 15:49:41,062 INFO: Parameter count for block 2: 202559488
+2026-01-19 15:49:41,113 INFO: Assigned layer_idx=3 to device='cuda:0'
+2026-01-19 15:49:41,113 INFO: Parameter count for block 3: 202387456
+2026-01-19 15:49:41,115 INFO: Assigned layer_idx=4 to device='cuda:0'
+2026-01-19 15:49:41,115 INFO: Parameter count for block 4: 202426112
+2026-01-19 15:49:41,118 INFO: Assigned layer_idx=5 to device='cuda:0'
+2026-01-19 15:49:41,118 INFO: Parameter count for block 5: 202461184
+2026-01-19 15:49:41,120 INFO: Assigned layer_idx=6 to device='cuda:0'
+2026-01-19 15:49:41,120 INFO: Parameter count for block 6: 202559488
+2026-01-19 15:49:41,121 INFO: Assigned layer_idx=7 to device='cuda:0'
+2026-01-19 15:49:41,122 INFO: Parameter count for block 7: 202426112
+2026-01-19 15:49:41,123 INFO: Assigned layer_idx=8 to device='cuda:0'
+2026-01-19 15:49:41,123 INFO: Parameter count for block 8: 202461184
+2026-01-19 15:49:41,126 INFO: Assigned layer_idx=9 to device='cuda:0'
+2026-01-19 15:49:41,126 INFO: Parameter count for block 9: 202559488
+2026-01-19 15:49:41,128 INFO: Assigned layer_idx=10 to device='cuda:0'
+2026-01-19 15:49:41,128 INFO: Parameter count for block 10: 202387456
+2026-01-19 15:49:41,129 INFO: Assigned layer_idx=11 to device='cuda:0'
+2026-01-19 15:49:41,130 INFO: Parameter count for block 11: 202426112
+2026-01-19 15:49:41,131 INFO: Assigned layer_idx=12 to device='cuda:0'
+2026-01-19 15:49:41,132 INFO: Parameter count for block 12: 202461184
+2026-01-19 15:49:41,133 INFO: Assigned layer_idx=13 to device='cuda:0'
+2026-01-19 15:49:41,133 INFO: Parameter count for block 13: 202559488
+2026-01-19 15:49:41,135 INFO: Assigned layer_idx=14 to device='cuda:0'
+2026-01-19 15:49:41,135 INFO: Parameter count for block 14: 202426112
+2026-01-19 15:49:41,137 INFO: Assigned layer_idx=15 to device='cuda:0'
+2026-01-19 15:49:41,137 INFO: Parameter count for block 15: 202461184
+2026-01-19 15:49:41,139 INFO: Assigned layer_idx=16 to device='cuda:0'
+2026-01-19 15:49:41,139 INFO: Parameter count for block 16: 202559488
+2026-01-19 15:49:41,139 ERROR:  53%|#####3    | 17/32 [00:00<00:00, 168.97it/s]
+2026-01-19 15:49:41,139 ERROR: [A
+2026-01-19 15:49:41,141 INFO: Assigned layer_idx=17 to device='cuda:0'
+2026-01-19 15:49:41,141 INFO: Parameter count for block 17: 202387456
+2026-01-19 15:49:41,143 INFO: Assigned layer_idx=18 to device='cuda:0'
+2026-01-19 15:49:41,143 INFO: Parameter count for block 18: 202426112
+2026-01-19 15:49:41,145 INFO: Assigned layer_idx=19 to device='cuda:0'
+2026-01-19 15:49:41,145 INFO: Parameter count for block 19: 202461184
+2026-01-19 15:49:41,147 INFO: Assigned layer_idx=20 to device='cuda:0'
+2026-01-19 15:49:41,148 INFO: Parameter count for block 20: 202559488
+2026-01-19 15:49:41,149 INFO: Assigned layer_idx=21 to device='cuda:0'
+2026-01-19 15:49:41,149 INFO: Parameter count for block 21: 202426112
+2026-01-19 15:49:41,151 INFO: Assigned layer_idx=22 to device='cuda:0'
+2026-01-19 15:49:41,151 INFO: Parameter count for block 22: 202461184
+2026-01-19 15:49:41,153 INFO: Assigned layer_idx=23 to device='cuda:0'
+2026-01-19 15:49:41,153 INFO: Parameter count for block 23: 202559488
+2026-01-19 15:49:41,155 INFO: Assigned layer_idx=24 to device='cuda:0'
+2026-01-19 15:49:41,155 INFO: Parameter count for block 24: 202387456
+2026-01-19 15:49:41,157 INFO: Assigned layer_idx=25 to device='cuda:0'
+2026-01-19 15:49:41,157 INFO: Parameter count for block 25: 202426112
+2026-01-19 15:49:41,159 INFO: Assigned layer_idx=26 to device='cuda:0'
+2026-01-19 15:49:41,159 INFO: Parameter count for block 26: 202461184
+2026-01-19 15:49:41,161 INFO: Assigned layer_idx=27 to device='cuda:0'
+2026-01-19 15:49:41,161 INFO: Parameter count for block 27: 202559488
+2026-01-19 15:49:41,163 INFO: Assigned layer_idx=28 to device='cuda:0'
+2026-01-19 15:49:41,163 INFO: Parameter count for block 28: 202426112
+2026-01-19 15:49:41,165 INFO: Assigned layer_idx=29 to device='cuda:0'
+2026-01-19 15:49:41,165 INFO: Parameter count for block 29: 202461184
+2026-01-19 15:49:41,167 INFO: Assigned layer_idx=30 to device='cuda:0'
+2026-01-19 15:49:41,167 INFO: Parameter count for block 30: 202559488
+2026-01-19 15:49:41,169 ERROR: Download complete: : 0.00B [00:00, ?B/s]
+2026-01-19 15:49:41,170 INFO: Assigned layer_idx=31 to device='cuda:0'
+2026-01-19 15:49:41,170 INFO: Parameter count for block 31: 202387456
+2026-01-19 15:49:41,170 ERROR: 100%|##########| 32/32 [00:00<00:00, 243.72it/s]
+2026-01-19 15:49:41,170 INFO: Initialized model
+2026-01-19 15:49:41,170 INFO: Loading /home/avik/.cache/huggingface/hub/models--arcinstitute--evo2_7b_base/snapshots/074097e9dc788e8bfe045d6495b9f6153a7c6bfc/evo2_7b_base.pt
+2026-01-19 15:49:41,261 INFO: Extra keys in state_dict: {'blocks.31.mixer.dense._extra_state', 'blocks.11.projections._extra_state', 'blocks.17.mixer.dense._extra_state', 'blocks.21.projections._extra_state', 'blocks.18.projections._extra_state', 'blocks.10.mixer.dense._extra_state', 'blocks.14.projections._extra_state', 'blocks.3.mixer.dense._extra_state', 'blocks.8.projections._extra_state', 'blocks.23.projections._extra_state', 'blocks.2.projections._extra_state', 'blocks.0.projections._extra_state', 'blocks.7.projections._extra_state', 'blocks.19.projections._extra_state', 'blocks.22.projections._extra_state', 'blocks.9.projections._extra_state', 'blocks.25.projections._extra_state', 'blocks.12.projections._extra_state', 'blocks.5.projections._extra_state', 'blocks.27.projections._extra_state', 'blocks.30.projections._extra_state', 'blocks.26.projections._extra_state', 'blocks.28.projections._extra_state', 'unembed.weight', 'blocks.15.projections._extra_state', 'blocks.4.projections._extra_state', 'blocks.20.projections._extra_state', 'blocks.29.projections._extra_state', 'blocks.1.projections._extra_state', 'blocks.6.projections._extra_state', 'blocks.16.projections._extra_state', 'blocks.24.mixer.dense._extra_state', 'blocks.13.projections._extra_state'}
+2026-01-19 15:49:43,873 INFO: Adjusting Wqkv for column split (permuting rows)
+2026-01-19 15:49:44,614 INFO: Model has no `.to()` method; skipping device transfer
+2026-01-19 15:49:44,614 INFO: ✓ Successfully loaded evo2_7b_base
+2026-01-19 15:49:44,614 INFO:   Device: cuda
+2026-01-19 15:49:44,614 INFO:   GPU: NVIDIA H100 80GB HBM3
+2026-01-19 15:49:44,614 INFO:   VRAM: 85.0 GB
+2026-01-19 15:49:44,614 INFO: 
+Loading ClinVar dataset (validation)...
+2026-01-19 15:49:45,012 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 15:49:45,030 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 15:49:45,257 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 15:49:45,910 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 15:49:46,237 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/revision/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3 "HTTP/1.1 200 OK"
+2026-01-19 15:49:46,516 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 15:49:46,803 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 15:49:54,282 INFO: HTTP Request: GET https://huggingface.co/api/datasets/GenerTeam/variant-effect-prediction/tree/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-01-19 15:49:54,509 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 15:49:54,528 INFO:   Split 'validation' not available — trying 'test' split instead
+2026-01-19 15:49:54,745 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-01-19 15:49:54,755 INFO: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/GenerTeam/variant-effect-prediction/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/README.md "HTTP/1.1 200 OK"
+2026-01-19 15:49:54,975 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 15:49:55,569 INFO: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/GenerTeam/variant-effect-prediction/GenerTeam/variant-effect-prediction.py "HTTP/1.1 404 Not Found"
+2026-01-19 15:49:55,792 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-01-19 15:49:56,055 INFO: HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=GenerTeam/variant-effect-prediction "HTTP/1.1 200 OK"
+2026-01-19 15:49:56,278 INFO: HTTP Request: HEAD https://huggingface.co/datasets/GenerTeam/variant-effect-prediction/resolve/379bf0bd7ec4130ec3d781e28e11b401f31ce7f3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-01-19 15:49:56,291 INFO:   Using split: test
+2026-01-19 15:49:56,293 INFO: ✓ Loaded 50 variants
+2026-01-19 15:49:56,293 INFO:   Fields: ['chrom', 'pos', 'ref', 'alt', 'label']... (total: 19)
+2026-01-19 15:49:56,294 INFO:   Sample variant fields:
+2026-01-19 15:49:56,294 INFO:     - chrom: 1
+2026-01-19 15:49:56,294 INFO:     - pos: 69511
+2026-01-19 15:49:56,294 INFO:     - ref: A
+2026-01-19 15:49:56,294 INFO:     - alt: G
+2026-01-19 15:49:56,294 INFO:     - label: 0
+2026-01-19 15:49:56,294 INFO: 
+======================================================================
+2026-01-19 15:49:56,294 INFO: EVALUATING ON DATASET - ABSOLUTE FINAL WORKING VERSION
+2026-01-19 15:49:56,294 INFO: ======================================================================
+2026-01-19 15:49:56,294 INFO: 
+Scoring 50 variants...
+2026-01-19 15:49:56,297 ERROR: Processing:   0%|          | 0/50 [00:00<?, ?it/s]
+2026-01-19 15:49:57,473 INFO: ✓ Debug var_0: ref=-19.3750, var=-27.3750, delta=-8.0000
+2026-01-19 15:49:57,473 ERROR: Processing:   2%|2         | 1/50 [00:01<00:57,  1.18s/it]
+2026-01-19 15:49:57,511 INFO: ✓ Debug var_1: ref=-27.1250, var=-27.1250, delta=0.0000
+2026-01-19 15:49:57,549 INFO: ✓ Debug var_2: ref=-27.3750, var=-27.1250, delta=0.2500
+2026-01-19 15:49:57,587 ERROR: Processing:   8%|8         | 4/50 [00:01<00:11,  3.95it/s]
+2026-01-19 15:49:57,702 ERROR: Processing:  14%|#4        | 7/50 [00:01<00:05,  7.25it/s]
+2026-01-19 15:49:57,816 ERROR: Processing:  20%|##        | 10/50 [00:01<00:03, 10.57it/s]
+2026-01-19 15:49:57,931 ERROR: Processing:  26%|##6       | 13/50 [00:01<00:02, 13.68it/s]
+2026-01-19 15:49:58,047 ERROR: Processing:  32%|###2      | 16/50 [00:01<00:02, 16.43it/s]
+2026-01-19 15:49:58,163 ERROR: Processing:  38%|###8      | 19/50 [00:01<00:01, 18.72it/s]
+2026-01-19 15:49:58,278 ERROR: Processing:  44%|####4     | 22/50 [00:01<00:01, 20.61it/s]
+2026-01-19 15:49:58,396 ERROR: Processing:  50%|#####     | 25/50 [00:02<00:01, 21.90it/s]
+2026-01-19 15:49:58,511 ERROR: Processing:  56%|#####6    | 28/50 [00:02<00:00, 23.08it/s]
+2026-01-19 15:49:58,626 ERROR: Processing:  62%|######2   | 31/50 [00:02<00:00, 23.94it/s]
+2026-01-19 15:49:58,743 ERROR: Processing:  68%|######8   | 34/50 [00:02<00:00, 24.42it/s]
+2026-01-19 15:49:58,862 ERROR: Processing:  74%|#######4  | 37/50 [00:02<00:00, 24.66it/s]
+2026-01-19 15:49:58,980 ERROR: Processing:  80%|########  | 40/50 [00:02<00:00, 24.89it/s]
+2026-01-19 15:49:59,102 ERROR: Processing:  86%|########6 | 43/50 [00:02<00:00, 24.79it/s]
+2026-01-19 15:49:59,222 ERROR: Processing:  92%|#########2| 46/50 [00:02<00:00, 24.81it/s]
+2026-01-19 15:49:59,344 ERROR: Processing:  98%|#########8| 49/50 [00:03<00:00, 24.79it/s]
+2026-01-19 15:49:59,385 ERROR: Processing: 100%|##########| 50/50 [00:03<00:00, 16.19it/s]
+2026-01-19 15:49:59,385 INFO: 
+✓ Delta Statistics:
+2026-01-19 15:49:59,385 INFO:   Mean: 2.7150
+2026-01-19 15:49:59,386 INFO:   Std: 5.4118
+2026-01-19 15:49:59,386 INFO:   Min: -8.0000
+2026-01-19 15:49:59,386 INFO:   Max: 8.0000
+2026-01-19 15:49:59,386 INFO: 
+======================================================================
+2026-01-19 15:49:59,386 INFO: CALCULATING METRICS
+2026-01-19 15:49:59,386 INFO: ======================================================================
+2026-01-19 15:49:59,394 INFO: Classification Metrics:
+2026-01-19 15:49:59,394 INFO:   Accuracy:              0.5000
+2026-01-19 15:49:59,394 INFO:   Precision:             0.3333
+2026-01-19 15:49:59,394 INFO:   Recall:                0.1364
+2026-01-19 15:49:59,394 INFO:   F1-Score:              0.1935
+2026-01-19 15:49:59,394 INFO:   MCC:                   -0.1007
+2026-01-19 15:49:59,394 INFO: 
+Ranking Metrics:
+2026-01-19 15:49:59,394 INFO:   AUC-ROC:               0.5000
+2026-01-19 15:49:59,394 INFO:   AUC-PR:                0.4312
+2026-01-19 15:49:59,394 INFO: 
+Detailed Metrics:
+2026-01-19 15:49:59,394 INFO:   Sensitivity (TPR):     0.1364
+2026-01-19 15:49:59,394 INFO:   Specificity (TNR):     0.7857
+2026-01-19 15:49:59,394 INFO:   PPV:                   0.3333
+2026-01-19 15:49:59,394 INFO:   NPV:                   0.5366
+2026-01-19 15:49:59,394 INFO: 
+Confusion Matrix:
+2026-01-19 15:49:59,394 INFO:   TP:      3  |  FP:      6
+2026-01-19 15:49:59,394 INFO:   FN:     19  |  TN:     22
+2026-01-19 15:49:59,394 INFO: 
+Creating visualizations...
+2026-01-19 15:49:59,597 INFO:   ✓ Saved ROC curve
+2026-01-19 15:49:59,721 INFO:   ✓ Saved confusion matrix
+2026-01-19 15:49:59,721 INFO: 
+Generating report...
+2026-01-19 15:49:59,726 INFO:   ✓ Saved report to /home/avik/Project/evo2/evo2/evo2/output/evaluation_report.txt
+2026-01-19 15:49:59,728 INFO:   ✓ Saved predictions to /home/avik/Project/evo2/evo2/evo2/output/variant_predictions.csv
+2026-01-19 15:49:59,729 INFO:   ✓ Saved metrics to /home/avik/Project/evo2/evo2/evo2/output/metrics.csv
+2026-01-19 15:49:59,729 INFO: 
+================================================================================
+EVO2 ABSOLUTE FINAL WORKING VEP EVALUATION
+Model: evo2_7b_base
+Scoring: Token-level log-likelihood (UTF-8 tokenization)
+Generated: 2026-01-19 15:49:59
+================================================================================
+
+DATASET INFORMATION
+--------------------------------------------------------------------------------
+Total samples evaluated: 50
+Dataset: GenerTeam ClinVar VEP Results
+
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Accuracy:              0.5000
+Precision:             0.3333
+Recall:                0.1364
+F1-Score:              0.1935
+MCC:                   -0.1007
+AUC-ROC:               0.5000
+AUC-PR:                0.4312
+
+DETAILED METRICS
+--------------------------------------------------------------------------------
+Sensitivity (TPR):     0.1364
+Specificity (TNR):     0.7857
+PPV:                   0.3333
+NPV:                   0.5366
+FPR:                   0.2143
+FNR:                   0.8636
+
+CONFUSION MATRIX
+--------------------------------------------------------------------------------
+TP (True Positives):        3  (correctly identified pathogenic)
+TN (True Negatives):       22  (correctly identified benign)
+FP (False Positives):       6  (false alarms)
+FN (False Negatives):      19  (missed pathogenic)
+
+TOP PREDICTIONS
+--------------------------------------------------------------------------------
+Most likely PATHOGENIC (lowest delta):
+   variant_id gene  delta  prediction  true_label
+0       var_0  N/A   -8.0           1           0
+18     var_18  N/A   -8.0           1           1
+21     var_21  N/A   -8.0           1           1
+33     var_33  N/A   -8.0           1           0
+36     var_36  N/A   -8.0           1           0
+
+Most likely BENIGN (highest delta):
+   variant_id gene  delta  prediction  true_label
+6       var_6  N/A    8.0           0           0
+7       var_7  N/A    8.0           0           1
+9       var_9  N/A    8.0           0           0
+10     var_10  N/A    8.0           0           0
+12     var_12  N/A    8.0           0           0
+
+INTERPRETATION
+--------------------------------------------------------------------------------
+AUC-ROC Assessment: Poor
+Accuracy Assessment: Fair
+Sensitivity (recall): 13.6% of pathogenic variants detected
+Specificity: 78.6% of benign variants correctly identified
+2026-01-19 15:49:59,729 INFO: 
+======================================================================
+2026-01-19 15:49:59,729 INFO: ✅ EVALUATION COMPLETE - ABSOLUTE FINAL WORKING VERSION!
+2026-01-19 15:49:59,729 INFO: Results saved to: /home/avik/Project/evo2/evo2/evo2/output
+2026-01-19 15:49:59,729 INFO: ======================================================================

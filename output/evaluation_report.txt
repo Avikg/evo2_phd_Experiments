@@ -1,0 +1,63 @@
+================================================================================
+EVO2 SCIENTIFICALLY RIGOROUS VEP EVALUATION REPORT
+Model: evo2_7b_base
+Scoring: Token-level log-likelihood (length-normalized)
+Threshold: 0.0000 (delta < threshold → pathogenic)
+Generated: 2026-01-19 17:02:39
+================================================================================
+
+DATASET INFORMATION
+--------------------------------------------------------------------------------
+Total samples evaluated: 40976
+Dataset: GenerTeam ClinVar VEP Results
+
+PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+Accuracy:              0.4864
+Precision:             0.5502
+Recall:                0.2976
+F1-Score:              0.3863
+MCC:                   0.0092
+AUC-ROC:               0.5154
+AUC-PR:                0.5455
+
+DETAILED METRICS
+--------------------------------------------------------------------------------
+Sensitivity (TPR):     0.2976
+Specificity (TNR):     0.7109
+PPV:                   0.5502
+NPV:                   0.4599
+FPR:                   0.2891
+FNR:                   0.7024
+
+CONFUSION MATRIX
+--------------------------------------------------------------------------------
+TP (True Positives):     6622  (correctly identified pathogenic)
+TN (True Negatives):    13310  (correctly identified benign)
+FP (False Positives):    5414  (false alarms)
+FN (False Negatives):   15630  (missed pathogenic)
+
+TOP PREDICTIONS
+--------------------------------------------------------------------------------
+Most likely PATHOGENIC (lowest delta):
+   variant_id gene     delta  prediction  true_label
+0       var_0  N/A -0.081683           1           0
+18     var_18  N/A -0.081683           1           1
+21     var_21  N/A -0.081683           1           1
+33     var_33  N/A -0.081683           1           0
+36     var_36  N/A -0.081683           1           0
+
+Most likely BENIGN (highest delta):
+   variant_id gene     delta  prediction  true_label
+6       var_6  N/A  0.081683           0           0
+7       var_7  N/A  0.081683           0           1
+9       var_9  N/A  0.081683           0           0
+10     var_10  N/A  0.081683           0           0
+12     var_12  N/A  0.081683           0           0
+
+INTERPRETATION
+--------------------------------------------------------------------------------
+AUC-ROC Assessment: Poor
+Accuracy Assessment: Fair
+Sensitivity (recall): 29.8% of pathogenic variants detected
+Specificity: 71.1% of benign variants correctly identified
